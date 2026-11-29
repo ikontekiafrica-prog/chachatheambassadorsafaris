@@ -1,0 +1,1644 @@
+/* ==========================================================================
+   CHACHA THE AMBASSADOR SAFARIS - MODERN LUXURY EDITORIAL DESIGN SYSTEM
+   Aesthetic: Contemporary African Luxury & Architectural Harmony
+   Principles:
+     1. ZERO GRADIENTS: Strictly solid, rich earth tones & balanced overlays.
+     2. TACTILE BORDER RADIUS: Refined curves (12px, 16px, 20px, 50px pill).
+     3. EDITORIAL TYPOGRAPHY: Playfair Display + Plus Jakarta Sans.
+     4. BREATHING ROOM: Clean whitespace, high-impact photography, clear visual flow.
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;0,900;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  /* SOLID LUXURY EARTH PALETTE (Strictly NO Gradients) */
+  --c-acacia: #0e2919;          /* Deep Serengeti Acacia Forest */
+  --c-acacia-dark: #07170e;     /* Night Camp Obsidian */
+  --c-acacia-mid: #163e27;      /* Warm Forest Pine */
+  --c-acacia-tint: #edf4ef;     /* Soft botanical wash */
+  
+  --c-ochre: #c85a17;           /* Maasai Rubega Terracotta */
+  --c-ochre-hover: #b04b0f;     /* Deep Terracotta */
+  --c-ochre-tint: #fcf1e8;      /* Warm clay tint */
+  
+  --c-gold: #dda136;            /* Savannah Sun Gold */
+  --c-gold-hover: #c48b25;      /* Deep Golden Ochre */
+  --c-gold-tint: #fbf6ec;       /* Golden sunrise tint */
+
+  --c-sand: #fbf9f5;            /* Pristine linen canvas */
+  --c-sand-card: #f4efeb;       /* Gentle card backing */
+  --c-sand-dark: #eae3d8;       /* Grounded container surface */
+  --c-border: #e4ddd2;          /* Subtle natural border */
+  --c-border-strong: #d2c8ba;   /* Accent divider border */
+
+  --c-text-main: #18201a;       /* Charcoal reading text */
+  --c-text-muted: #5e665d;      /* Secondary editorial text */
+  --c-white: #ffffff;           /* Crisp pure white */
+
+  /* BORDER RADIUS SYSTEM */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 50px;
+
+  /* SHADOWS (Ambient, Natural Diffusion) */
+  --shadow-sm: 0 4px 12px rgba(14, 41, 25, 0.05);
+  --shadow-md: 0 10px 25px rgba(14, 41, 25, 0.08);
+  --shadow-lg: 0 18px 45px rgba(14, 41, 25, 0.12);
+  --shadow-hover: 0 20px 40px rgba(200, 90, 23, 0.16);
+
+  /* TYPOGRAPHY */
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* ==========================================================================
+   GLOBAL RESET & FOUNDATION
+   ========================================================================== */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--c-sand);
+  color: var(--c-text-main);
+  font-size: 15px;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6,
+.font-serif {
+  font-family: var(--font-serif);
+  color: var(--c-acacia);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+p {
+  color: var(--c-text-muted);
+  line-height: 1.75;
+  margin-bottom: 1.25rem;
+}
+
+/* Kill all generic Colorlib background gradients */
+.slider_bg_1, .slider_bg_2, .slider_bg_3,
+.where_togo_area, .popular_destination_area,
+.popular_places_area, .newletter_area,
+.video_area, .footer, .header-area,
+.boxed-btn3, .boxed-btn4, .btn {
+  background-image: none !important;
+}
+
+/* ==========================================================================
+   TOP UTILITY BAR (PRE-HEADER - TRUST & ACCREDITATION)
+   ========================================================================== */
+.safari-topbar {
+  background: var(--c-acacia-dark) !important;
+  color: rgba(255, 255, 255, 0.85) !important;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  position: relative;
+  z-index: 999999 !important;
+}
+
+.safari-topbar a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none !important;
+  transition: color 0.2s ease;
+}
+
+.safari-topbar a:hover {
+  color: var(--c-gold);
+}
+
+.topbar-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ==========================================================================
+   HEADER & NAVIGATION (WORLD-CLASS LUXURY SAFARI ARCHITECTURE)
+   ========================================================================== */
+header {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 999999 !important;
+  width: 100%;
+}
+
+.header-area {
+  position: relative;
+  z-index: 999999 !important;
+  width: 100%;
+}
+
+.main-header-area {
+  background: var(--c-white) !important;
+  box-shadow: 0 2px 15px rgba(14, 41, 25, 0.05);
+  padding: 10px 0 !important;
+  position: relative !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  z-index: 999999 !important;
+  border-bottom: 1px solid var(--c-border);
+  transition: padding 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, background 0.3s ease;
+}
+
+/* Scrolled / Sticky State: Seamless, Fixed & Frosted Glass */
+.header-area .main-header-area.sticky,
+.main-header-area.sticky {
+  position: relative !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  z-index: 999999 !important;
+  transform: none !important;
+  background: rgba(255, 255, 255, 0.98) !important;
+  backdrop-filter: blur(16px) !important;
+  box-shadow: 0 8px 32px rgba(14, 41, 25, 0.09) !important;
+  border-bottom: 1px solid var(--c-border) !important;
+  padding: 8px 0 !important;
+}
+
+.header_bottom_border {
+  border-bottom: none !important;
+  padding-bottom: 0 !important;
+}
+
+.safari-nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+/* BRAND LOGO EMBLEM */
+.safari-brand-logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none !important;
+  flex-shrink: 0;
+  padding: 2px 0;
+}
+
+.safari-brand-logo img {
+  height: 64px;
+  width: auto;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+  transition: transform 0.25s ease, height 0.25s ease;
+  display: block;
+}
+
+.safari-brand-logo:hover img {
+  transform: scale(1.04);
+}
+
+.main-header-area.sticky .safari-brand-logo img {
+  height: 54px;
+}
+
+/* DESKTOP NAV LINKS (EDITORIAL LUXURY WITH SUBTLE ANIMATED INDICATOR) */
+.main-menu nav ul#navigation {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.main-menu nav ul#navigation > li {
+  margin: 0 8px;
+}
+
+.main-menu nav ul#navigation > li > a {
+  font-family: var(--font-sans) !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  color: var(--c-acacia) !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1.2px !important;
+  padding: 12px 10px !important;
+  position: relative !important;
+  display: inline-block !important;
+  text-decoration: none !important;
+  background: transparent !important;
+  transition: color 0.25s ease !important;
+}
+
+/* Animated Hairline Underline on Hover & Active */
+.main-menu nav ul#navigation > li > a::after {
+  content: "";
+  position: absolute;
+  bottom: 2px;
+  left: 10px;
+  right: 10px;
+  height: 2px;
+  background: var(--c-ochre);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.main-menu nav ul#navigation > li > a:hover {
+  color: var(--c-ochre) !important;
+  background: transparent !important;
+}
+
+.main-menu nav ul#navigation > li > a:hover::after,
+.main-menu nav ul#navigation > li > a.active::after {
+  transform: scaleX(1);
+}
+
+.main-menu nav ul#navigation > li > a.active {
+  color: var(--c-ochre) !important;
+  background: transparent !important;
+}
+
+/* HEADER ACTION CLUSTER */
+.safari-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+/* WhatsApp Concierge Pill */
+.header-quick-call {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--c-acacia);
+  text-decoration: none !important;
+  background: var(--c-sand);
+  border: 1px solid var(--c-border);
+  padding: 8px 18px;
+  border-radius: var(--radius-pill);
+  transition: all 0.25s ease;
+}
+
+.header-quick-call .wa-live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #25d366;
+  display: inline-block;
+  box-shadow: 0 0 0 2px rgba(37, 211, 102, 0.25);
+  animation: pulse-green 2s infinite;
+}
+
+@keyframes pulse-green {
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+  70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(37, 211, 102, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+
+.header-quick-call i {
+  color: #25d366;
+  font-size: 15px;
+}
+
+.header-quick-call:hover {
+  background: var(--c-acacia);
+  border-color: var(--c-acacia);
+  color: var(--c-white) !important;
+  transform: translateY(-2px);
+}
+
+/* Primary Boutique CTA Button */
+.header-book-btn {
+  background: var(--c-ochre) !important;
+  color: var(--c-white) !important;
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  padding: 10px 24px;
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--c-ochre);
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 14px rgba(200, 90, 23, 0.25);
+}
+
+.header-book-btn i {
+  transition: transform 0.25s ease;
+}
+
+.header-book-btn:hover {
+  background: var(--c-ochre-hover) !important;
+  border-color: var(--c-ochre-hover) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(200, 90, 23, 0.35);
+}
+
+.header-book-btn:hover i {
+  transform: translateX(3px);
+}
+
+/* MOBILE QUICK WHATSAPP ICON */
+.mobile-quick-wa {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #25d366;
+  color: #ffffff !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  text-decoration: none !important;
+  box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+  transition: transform 0.2s ease;
+}
+
+.mobile-quick-wa:hover {
+  transform: scale(1.08);
+}
+
+/* ==========================================================================
+   SLICKNAV MOBILE DRAWER OVERHAUL (SUPER CLEAN & LUXURIOUS)
+   ========================================================================== */
+.mobile_menu {
+  position: relative;
+  display: block;
+}
+
+.slicknav_menu {
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  float: none !important;
+}
+
+.slicknav_btn {
+  background: var(--c-sand) !important;
+  border: 1px solid var(--c-border-strong) !important;
+  border-radius: var(--radius-md) !important;
+  padding: 8px 11px !important;
+  margin: 0 !important;
+  cursor: pointer;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  float: none !important;
+  position: static !important;
+  outline: none !important;
+}
+
+.slicknav_btn:hover {
+  background: var(--c-acacia) !important;
+  border-color: var(--c-acacia) !important;
+}
+
+.slicknav_btn .slicknav_icon-bar {
+  background-color: var(--c-acacia) !important;
+  width: 20px !important;
+  height: 2.5px !important;
+  border-radius: 2px !important;
+  transition: background 0.2s ease;
+}
+
+.slicknav_btn:hover .slicknav_icon-bar {
+  background-color: var(--c-white) !important;
+}
+
+.slicknav_btn .slicknav_icon-bar + .slicknav_icon-bar {
+  margin-top: 3.5px !important;
+}
+
+/* Mobile Dropdown Panel */
+.slicknav_nav {
+  position: absolute !important;
+  top: calc(100% + 14px) !important;
+  right: 0 !important;
+  left: auto !important;
+  width: 300px !important;
+  max-width: 92vw !important;
+  background: var(--c-white) !important;
+  border-radius: var(--radius-lg) !important;
+  border: 1px solid var(--c-border) !important;
+  box-shadow: 0 25px 60px rgba(14, 41, 25, 0.2) !important;
+  padding: 16px !important;
+  z-index: 9999999 !important;
+}
+
+.slicknav_nav li {
+  margin-bottom: 4px !important;
+  list-style: none !important;
+}
+
+.slicknav_nav li a {
+  font-family: var(--font-sans) !important;
+  font-size: 13.5px !important;
+  font-weight: 700 !important;
+  color: var(--c-acacia) !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.8px !important;
+  padding: 12px 16px !important;
+  border-radius: var(--radius-md) !important;
+  transition: all 0.2s ease !important;
+  display: block !important;
+  text-decoration: none !important;
+}
+
+.slicknav_nav li a:hover {
+  background: var(--c-sand) !important;
+  color: var(--c-ochre) !important;
+  padding-left: 20px !important;
+}
+
+.slicknav_nav li a.active {
+  background: var(--c-ochre-tint) !important;
+  color: var(--c-ochre) !important;
+  font-weight: 800 !important;
+}
+
+/* ==========================================================================
+   HERO / BANNER SECTION (CINEMATIC LUXURY)
+   ========================================================================== */
+.safari-hero-area {
+  position: relative;
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  background-color: var(--c-acacia);
+  background-image: url('../img/safari/hero-safari.jpg');
+  background-size: cover;
+  background-position: center center;
+  padding: 140px 0 100px;
+}
+
+.safari-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(14, 41, 25, 0.72); /* Solid transparent overlay - NO gradient */
+  z-index: 1;
+}
+
+.safari-hero-content {
+  position: relative;
+  z-index: 2;
+  color: var(--c-white);
+}
+
+.eyebrow-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: var(--c-gold);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  padding: 6px 18px;
+  border-radius: var(--radius-pill);
+  margin-bottom: 20px;
+}
+
+.eyebrow-pill .dot {
+  width: 7px;
+  height: 7px;
+  background: var(--c-gold);
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.safari-hero-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--c-white);
+  margin-bottom: 22px;
+  letter-spacing: -0.5px;
+}
+
+.safari-hero-title span.highlight {
+  color: var(--c-gold);
+  font-style: italic;
+  font-weight: 600;
+}
+
+.safari-hero-subtitle {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 640px;
+  margin-bottom: 35px;
+}
+
+.hero-btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.btn-luxury-primary {
+  background: var(--c-ochre);
+  color: var(--c-white) !important;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  padding: 14px 34px;
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--c-ochre);
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.25s ease;
+  box-shadow: 0 8px 24px rgba(200, 90, 23, 0.35);
+}
+
+.btn-luxury-primary:hover {
+  background: var(--c-ochre-hover);
+  border-color: var(--c-ochre-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(200, 90, 23, 0.45);
+}
+
+.btn-luxury-outline {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  color: var(--c-white) !important;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  padding: 14px 30px;
+  border-radius: var(--radius-pill);
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.25s ease;
+}
+
+.btn-luxury-outline:hover {
+  background: var(--c-white);
+  color: var(--c-acacia) !important;
+  border-color: var(--c-white);
+  transform: translateY(-2px);
+}
+
+/* Trust Metric Counter Bar */
+.hero-trust-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 24px;
+}
+
+.trust-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.trust-item .value {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--c-gold);
+  line-height: 1;
+}
+
+.trust-item .label {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.75);
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+/* ==========================================================================
+   SAFARI PLANNER BAR (FLOATING SEARCH / INQUIRY)
+   ========================================================================== */
+.safari-planner-wrap {
+  position: relative;
+  z-index: 2 !important;
+  margin-top: -50px;
+  padding-bottom: 40px;
+}
+
+.safari-planner-card {
+  background: var(--c-white);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--c-border);
+  padding: 30px 36px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Custom Luxury Select Controls inside Trip Planner */
+.safari-planner-card .nice-select {
+  height: 50px !important;
+  line-height: 48px !important;
+  border-radius: var(--radius-md) !important;
+  border: 1px solid var(--c-border-strong) !important;
+  background-color: var(--c-sand) !important;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
+  color: var(--c-text-main) !important;
+  padding: 0 16px !important;
+  width: 100% !important;
+  float: none !important;
+  box-shadow: none !important;
+}
+
+.safari-planner-card .nice-select:focus,
+.safari-planner-card .nice-select.open {
+  border-color: var(--c-ochre) !important;
+  background-color: var(--c-white) !important;
+}
+
+.safari-planner-card .nice-select .list {
+  background: var(--c-white) !important;
+  border-radius: var(--radius-md) !important;
+  border: 1px solid var(--c-border) !important;
+  box-shadow: 0 14px 35px rgba(14, 41, 25, 0.15) !important;
+  z-index: 50 !important;
+  width: 100% !important;
+  margin-top: 6px !important;
+}
+
+.safari-planner-card .nice-select .option {
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  color: var(--c-acacia) !important;
+  padding: 10px 16px !important;
+  min-height: 42px !important;
+  line-height: 22px !important;
+  transition: all 0.2s ease !important;
+}
+
+.safari-planner-card .nice-select .option:hover,
+.safari-planner-card .nice-select .option.focus,
+.safari-planner-card .nice-select .option.selected.focus {
+  background-color: var(--c-ochre-tint) !important;
+  color: var(--c-ochre) !important;
+}
+
+.planner-header-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--c-border);
+}
+
+.planner-header-label h4 {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--c-acacia);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.planner-header-label h4 i {
+  color: var(--c-ochre);
+}
+
+.planner-header-label .badge-tag {
+  background: var(--c-acacia-tint);
+  color: var(--c-acacia);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+}
+
+.safari-planner-card .form-group {
+  margin-bottom: 0;
+}
+
+.safari-planner-card label {
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--c-text-muted);
+  margin-bottom: 6px;
+  display: block;
+}
+
+.safari-planner-card .form-control,
+.safari-planner-card select {
+  height: 50px;
+  border-radius: var(--radius-md) !important;
+  border: 1px solid var(--c-border-strong) !important;
+  background-color: var(--c-sand) !important;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
+  color: var(--c-text-main) !important;
+  padding: 0 16px !important;
+  transition: all 0.25s ease !important;
+}
+
+.safari-planner-card .form-control:focus,
+.safari-planner-card select:focus {
+  border-color: var(--c-ochre) !important;
+  background-color: var(--c-white) !important;
+  box-shadow: 0 0 0 3px rgba(200, 90, 23, 0.15) !important;
+  outline: none !important;
+}
+
+.btn-planner-submit {
+  width: 100%;
+  height: 50px;
+  background: var(--c-ochre) !important;
+  color: var(--c-white) !important;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-radius: var(--radius-md) !important;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.25s ease;
+  box-shadow: 0 6px 18px rgba(200, 90, 23, 0.25);
+}
+
+.btn-planner-submit:hover {
+  background: var(--c-ochre-hover) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(200, 90, 23, 0.35);
+}
+
+/* ==========================================================================
+   SECTION TITLES & EDITORIAL LABELS
+   ========================================================================== */
+.section-headline-wrap {
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.section-eyebrow {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  color: var(--c-ochre);
+  margin-bottom: 10px;
+}
+
+.section-main-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--c-acacia);
+  line-height: 1.2;
+  margin-bottom: 16px;
+  letter-spacing: -0.5px;
+}
+
+.section-main-title span.accent-italic {
+  color: var(--c-ochre);
+  font-style: italic;
+  font-weight: 600;
+}
+
+.section-lead-text {
+  font-size: 16px;
+  color: var(--c-text-muted);
+  max-width: 680px;
+  line-height: 1.8;
+}
+
+.section-lead-text.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ==========================================================================
+   CHACHA DUAL-IDENTITY SHOWCASE (THE AMBASSADOR GUIDE)
+   ========================================================================== */
+.chacha-showcase-section {
+  background: var(--c-white);
+  padding: 100px 0;
+  border-top: 1px solid var(--c-border);
+  border-bottom: 1px solid var(--c-border);
+}
+
+.chacha-card-container {
+  background: var(--c-sand);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--c-border);
+  padding: 48px;
+  box-shadow: var(--shadow-sm);
+}
+
+.dual-portrait-frame {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.portrait-item {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  background: var(--c-white);
+}
+
+.portrait-item img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.portrait-item:hover img {
+  transform: scale(1.04);
+}
+
+.portrait-label {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  right: 14px;
+  background: rgba(14, 41, 25, 0.92);
+  color: var(--c-white);
+  padding: 8px 14px;
+  border-radius: var(--radius-md);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.portrait-label.ochre-badge {
+  background: rgba(200, 90, 23, 0.95);
+}
+
+.quote-highlight-card {
+  background: var(--c-acacia);
+  color: var(--c-white);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  margin-top: 20px;
+  position: relative;
+  box-shadow: var(--shadow-md);
+}
+
+.quote-highlight-card p {
+  color: rgba(255, 255, 255, 0.92);
+  font-family: var(--font-serif);
+  font-size: 16px;
+  font-style: italic;
+  margin-bottom: 8px;
+}
+
+.quote-highlight-card .quote-author {
+  font-family: var(--font-sans);
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--c-gold);
+}
+
+.founder-feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 30px;
+}
+
+.founder-feature-list li {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 14px;
+  font-size: 14.5px;
+  color: var(--c-text-main);
+}
+
+.founder-feature-list li i {
+  color: var(--c-ochre);
+  font-size: 16px;
+  margin-right: 12px;
+  margin-top: 4px;
+}
+
+.guide-stats-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 30px 0;
+}
+
+.guide-stat-box {
+  background: var(--c-white);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--c-border);
+  padding: 18px 14px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.guide-stat-box .num {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--c-ochre);
+  line-height: 1;
+}
+
+.guide-stat-box .lbl {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--c-text-muted);
+  margin-top: 6px;
+}
+
+/* ==========================================================================
+   SAFARI PACKAGES / CIRCUITS (MODERN ROUNDED CARDS)
+   ========================================================================== */
+.safari-circuits-area {
+  padding: 100px 0 80px;
+  background: var(--c-sand);
+}
+
+.safari-package-card {
+  background: var(--c-white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--c-border);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.35s ease;
+  margin-bottom: 35px;
+  display: flex;
+  flex-direction: column;
+  height: calc(100% - 35px);
+}
+
+.safari-package-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--c-ochre);
+}
+
+.safari-card-thumb {
+  position: relative;
+  height: 250px;
+  overflow: hidden;
+  background: var(--c-acacia);
+}
+
+.safari-card-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.safari-package-card:hover .safari-card-thumb img {
+  transform: scale(1.07);
+}
+
+.safari-card-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: var(--c-acacia);
+  color: var(--c-white);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.safari-card-badge.highlight {
+  background: var(--c-ochre);
+}
+
+.safari-price-pill {
+  position: absolute;
+  bottom: 14px;
+  right: 14px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(4px);
+  color: var(--c-acacia);
+  padding: 6px 16px;
+  border-radius: var(--radius-pill);
+  font-size: 13.5px;
+  font-weight: 800;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.safari-price-pill small {
+  font-size: 10.5px;
+  color: var(--c-text-muted);
+  font-weight: 600;
+}
+
+.safari-card-body {
+  padding: 24px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.safari-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--c-ochre);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 10px;
+}
+
+.safari-card-body h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.35;
+  margin-bottom: 12px;
+}
+
+.safari-card-body h3 a {
+  color: var(--c-acacia);
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.safari-package-card:hover .safari-card-body h3 a {
+  color: var(--c-ochre);
+}
+
+.safari-card-body p {
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--c-text-muted);
+  margin-bottom: 20px;
+}
+
+.safari-highlights-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.chip-tag {
+  background: var(--c-sand);
+  color: var(--c-text-main);
+  border: 1px solid var(--c-border);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+}
+
+.safari-card-footer {
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid var(--c-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.btn-card-inquire {
+  background: var(--c-acacia);
+  color: var(--c-white) !important;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 8px 18px;
+  border-radius: var(--radius-pill);
+  text-decoration: none !important;
+  transition: all 0.25s ease;
+}
+
+.safari-package-card:hover .btn-card-inquire {
+  background: var(--c-ochre);
+}
+
+.card-rating-line {
+  color: var(--c-gold);
+  font-size: 12px;
+}
+
+.card-rating-line span {
+  color: var(--c-text-muted);
+  font-weight: 600;
+  margin-left: 4px;
+}
+
+/* ==========================================================================
+   WHY CHACHA / SAFARI PILLARS
+   ========================================================================== */
+.pillars-section {
+  padding: 100px 0;
+  background: var(--c-white);
+}
+
+.pillar-feature-card {
+  background: var(--c-sand);
+  border-radius: var(--radius-lg);
+  padding: 36px 28px;
+  border: 1px solid var(--c-border);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.3s ease;
+  height: calc(100% - 30px);
+  margin-bottom: 30px;
+}
+
+.pillar-feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--c-ochre);
+}
+
+.pillar-icon-box {
+  width: 64px;
+  height: 64px;
+  background: var(--c-white);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  color: var(--c-ochre);
+  margin-bottom: 20px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--c-border);
+}
+
+.pillar-feature-card h4 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: var(--c-acacia);
+}
+
+.pillar-feature-card p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--c-text-muted);
+  margin-bottom: 0;
+}
+
+/* ==========================================================================
+   AUTHENTIC CLIENT REVIEWS (REAL SAFARI REVIEWS)
+   ========================================================================== */
+.safari-reviews-section {
+  padding: 100px 0;
+  background: var(--c-acacia);
+  color: var(--c-white);
+  position: relative;
+}
+
+.review-luxury-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-lg);
+  padding: 36px 32px;
+  margin-bottom: 30px;
+  transition: all 0.3s ease;
+}
+
+.review-luxury-card:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--c-gold);
+}
+
+.review-stars {
+  color: var(--c-gold);
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.review-text {
+  font-family: var(--font-serif);
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.92);
+  margin-bottom: 24px;
+}
+
+.review-client-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.review-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--c-gold);
+}
+
+.client-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--c-white);
+}
+
+.client-origin {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+/* ==========================================================================
+   LODGES & CAMPS PREVIEW
+   ========================================================================== */
+.lodges-preview-section {
+  padding: 100px 0;
+  background: var(--c-sand);
+}
+
+.lodge-gallery-card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  height: 320px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 30px;
+}
+
+.lodge-gallery-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.lodge-gallery-card:hover img {
+  transform: scale(1.08);
+}
+
+.lodge-card-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(14, 41, 25, 0.88);
+  padding: 20px 24px;
+  color: var(--c-white);
+  border-bottom-left-radius: var(--radius-lg);
+  border-bottom-right-radius: var(--radius-lg);
+}
+
+.lodge-card-overlay h4 {
+  color: var(--c-white);
+  font-size: 1.2rem;
+  margin-bottom: 4px;
+}
+
+.lodge-card-overlay span {
+  font-size: 12px;
+  color: var(--c-gold);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   INTERACTIVE INQUIRY & BOOKING SECTION
+   ========================================================================== */
+.booking-inquiry-section {
+  padding: 100px 0;
+  background: var(--c-white);
+}
+
+.inquiry-box-container {
+  background: var(--c-sand);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--c-border);
+  padding: 48px;
+  box-shadow: var(--shadow-md);
+}
+
+.inquiry-box-container .form-control {
+  border-radius: var(--radius-md) !important;
+  border: 1px solid var(--c-border-strong) !important;
+  background: var(--c-white) !important;
+  padding: 12px 18px !important;
+  font-size: 14px !important;
+}
+
+.inquiry-box-container .form-control:focus {
+  border-color: var(--c-ochre) !important;
+  box-shadow: 0 0 0 3px rgba(200, 90, 23, 0.15) !important;
+}
+
+.btn-inquiry-submit {
+  background: var(--c-ochre) !important;
+  color: var(--c-white) !important;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  padding: 14px 34px;
+  border-radius: var(--radius-pill) !important;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(200, 90, 23, 0.3);
+  transition: all 0.25s ease;
+}
+
+.btn-inquiry-submit:hover {
+  background: var(--c-ochre-hover) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(200, 90, 23, 0.4);
+}
+
+/* ==========================================================================
+   FOOTER (RICH DEEP ACACIA LUXURY)
+   ========================================================================== */
+.footer-luxury {
+  background: var(--c-acacia-dark) !important;
+  color: rgba(255, 255, 255, 0.78);
+  padding: 80px 0 30px;
+  border-top: 4px solid var(--c-ochre);
+}
+
+.footer-widget-title {
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.8px;
+  color: var(--c-white);
+  margin-bottom: 22px;
+  position: relative;
+  padding-bottom: 8px;
+}
+
+.footer-widget-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 32px;
+  height: 2px;
+  background: var(--c-gold);
+}
+
+.footer-luxury p {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 13.5px;
+  line-height: 1.7;
+}
+
+.footer-luxury a {
+  color: rgba(255, 255, 255, 0.78);
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.footer-luxury a:hover {
+  color: var(--c-gold);
+}
+
+.footer-links-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links-list li {
+  margin-bottom: 10px;
+  font-size: 13.5px;
+}
+
+.footer-links-list li a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 14px;
+  font-size: 13.5px;
+}
+
+.footer-contact-item i {
+  color: var(--c-gold);
+  font-size: 16px;
+  margin-top: 3px;
+}
+
+.footer-bottom-bar {
+  margin-top: 60px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 12.5px;
+}
+
+/* ==========================================================================
+   FLOATING WHATSAPP CONCIERGE BUTTON
+   ========================================================================== */
+.floating-whatsapp-btn {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 9999;
+  background: #25d366;
+  color: #ffffff !important;
+  width: 60px;
+  height: 60px;
+  border-radius: 50% !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+  text-decoration: none !important;
+  transition: all 0.3s ease;
+}
+
+.floating-whatsapp-btn:hover {
+  background: #20ba5a;
+  transform: scale(1.08) translateY(-4px);
+  box-shadow: 0 12px 30px rgba(37, 211, 102, 0.55);
+}
+
+.floating-whatsapp-btn .tooltip-bubble {
+  visibility: hidden;
+  opacity: 0;
+  position: absolute;
+  right: 72px;
+  background: var(--c-acacia-dark);
+  color: var(--c-white);
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  letter-spacing: 0.5px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: var(--shadow-md);
+  transition: all 0.25s ease;
+}
+
+.floating-whatsapp-btn:hover .tooltip-bubble {
+  visibility: visible;
+  opacity: 1;
+  right: 76px;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN REFINEMENTS
+   ========================================================================== */
+@media (max-width: 1199.98px) {
+  .main-menu nav ul#navigation > li > a {
+    padding: 8px 10px !important;
+    font-size: 12.5px !important;
+  }
+  .safari-brand-logo img {
+    height: 62px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .safari-topbar {
+    display: none !important;
+  }
+  .safari-brand-logo img {
+    height: 56px;
+  }
+  .safari-hero-title {
+    font-size: 2.5rem;
+  }
+  .safari-planner-wrap {
+    margin-top: 20px;
+  }
+  .dual-portrait-frame {
+    grid-template-columns: 1fr;
+    margin-bottom: 30px;
+  }
+  .portrait-item img {
+    height: 320px;
+  }
+  .guide-stats-strip {
+    grid-template-columns: 1fr 1fr;
+  }
+  .chacha-card-container {
+    padding: 28px 20px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .main-header-area {
+    padding: 8px 0 !important;
+  }
+  .safari-brand-logo img {
+    height: 50px;
+  }
+  .safari-header-actions {
+    gap: 8px;
+  }
+  .mobile-quick-wa {
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+  }
+  .slicknav_btn {
+    padding: 7px 9px !important;
+  }
+  .slicknav_btn .slicknav_icon-bar {
+    width: 18px !important;
+  }
+  .safari-hero-title {
+    font-size: 2rem;
+  }
+  .hero-trust-bar {
+    gap: 16px;
+  }
+  .trust-item .value {
+    font-size: 1.4rem;
+  }
+  .safari-planner-card {
+    padding: 20px 16px;
+  }
+  .guide-stats-strip {
+    grid-template-columns: 1fr;
+  }
+  .floating-whatsapp-btn {
+    bottom: 20px;
+    right: 20px;
+    width: 52px;
+    height: 52px;
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 420px) {
+  .safari-brand-logo img {
+    height: 46px;
+  }
+  .header-book-btn {
+    padding: 8px 14px;
+    font-size: 11.5px;
+  }
+}
