@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /app/
+Disallow: /database/
+Disallow: /data/
+Disallow: /picha/
+Disallow: /scss/
+
+Sitemap: https://chachatheambassadorsafaris.com/sitemap.xml

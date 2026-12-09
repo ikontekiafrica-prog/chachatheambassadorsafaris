@@ -1,0 +1,613 @@
+{
+    "generated_at": "2026-12-08T20:06:37+00:00",
+    "total_packages": 60,
+    "categories": {
+        "day-tours": 12,
+        "luxury-experiences": 12,
+        "hiking-trekking": 12,
+        "zanzibar-culture": 12,
+        "northern-circuit": 12
+    },
+    "keyword_map": [
+        {
+            "slug": "stone-town-prison-island-day-tour",
+            "url": "/safari/stone-town-prison-island-day-tour/",
+            "category": "day-tours",
+            "primary_keyword": "stone town and prison island day tour",
+            "search_intent": "Combined guided Stone Town walk and Changuu boat excursion in one day",
+            "meta_title": "Stone Town & Prison Island Day Tour | Chacha Zanzibar",
+            "h1": "Stone Town & Prison Island Full-Day Combo Tour",
+            "price_usd": 95
+        },
+        {
+            "slug": "safari-blue-fumba-lagoon-dhow",
+            "url": "/safari/safari-blue-fumba-lagoon-dhow/",
+            "category": "day-tours",
+            "primary_keyword": "safari blue zanzibar excursion",
+            "search_intent": "Full-day traditional dhow sailing & seafood BBQ in Menai Bay",
+            "meta_title": "Safari Blue Zanzibar Dhow Tour (Fumba) | Chacha Safaris",
+            "h1": "Safari Blue Fumba Menai Bay Dhow & Sandbank Day Tour",
+            "price_usd": 110
+        },
+        {
+            "slug": "jozani-forest-red-colobus-tour",
+            "url": "/safari/jozani-forest-red-colobus-tour/",
+            "category": "day-tours",
+            "primary_keyword": "jozani forest zanzibar monkey tour",
+            "search_intent": "Half-day wildlife viewing for Zanzibar Red Colobus monkeys and boardwalk",
+            "meta_title": "Jozani Forest Red Colobus Monkey Tour | Chacha Zanzibar",
+            "h1": "Jozani-Chwaka Forest Endemic Red Colobus Tour",
+            "price_usd": 75
+        },
+        {
+            "slug": "mnemba-atoll-snorkeling-day-trip",
+            "url": "/safari/mnemba-atoll-snorkeling-day-trip/",
+            "category": "day-tours",
+            "primary_keyword": "mnemba atoll snorkeling boat trip",
+            "search_intent": "Day trip boat snorkeling off Mnemba Island coral reef from Matemwe/Nungwi",
+            "meta_title": "Mnemba Atoll Snorkeling Day Trip Zanzibar | Chacha Safaris",
+            "h1": "Mnemba Atoll Protected Coral Reef Snorkeling Trip",
+            "price_usd": 105
+        },
+        {
+            "slug": "nakupenda-sandbank-picnic-tour",
+            "url": "/safari/nakupenda-sandbank-picnic-tour/",
+            "category": "day-tours",
+            "primary_keyword": "nakupenda sandbank private tour",
+            "search_intent": "Vanishing white sandbank boat picnic excursion near Stone Town",
+            "meta_title": "Nakupenda Sandbank Tour Zanzibar (Lunch Included) | Chacha",
+            "h1": "Nakupenda Vanishing Sandbank & Seafood Picnic",
+            "price_usd": 85
+        },
+        {
+            "slug": "kendwa-sunset-dhow-cruise",
+            "url": "/safari/kendwa-sunset-dhow-cruise/",
+            "category": "day-tours",
+            "primary_keyword": "kendwa beach sunset dhow cruise",
+            "search_intent": "Evening wooden dhow sailing off Kendwa Rocks at sunset",
+            "meta_title": "Kendwa Beach Sunset Dhow Cruise Zanzibar | Chacha Safaris",
+            "h1": "Kendwa Sunset Wooden Dhow Sailing Cruise",
+            "price_usd": 55
+        },
+        {
+            "slug": "kizimkazi-ethical-dolphin-snorkeling",
+            "url": "/safari/kizimkazi-ethical-dolphin-snorkeling/",
+            "category": "day-tours",
+            "primary_keyword": "kizimkazi dolphin ethical snorkel tour",
+            "search_intent": "Responsible dolphin watching and coastal boat trip in Kizimkazi",
+            "meta_title": "Kizimkazi Ethical Dolphin Tour Zanzibar | Chacha Safaris",
+            "h1": "Kizimkazi Ethical Dolphin Watching & Dimbani Coast Tour",
+            "price_usd": 85
+        },
+        {
+            "slug": "kuza-cave-paje-lagoon-day-trip",
+            "url": "/safari/kuza-cave-paje-lagoon-day-trip/",
+            "category": "day-tours",
+            "primary_keyword": "kuza cave and paje beach tour",
+            "search_intent": "Day trip to Jambiani Kuza freshwater limestone cave and Paje beach",
+            "meta_title": "Kuza Cave & Paje Lagoon Day Tour Zanzibar | Chacha Safaris",
+            "h1": "Kuza Sacred Limestone Cave & Paje Beach Escape",
+            "price_usd": 70
+        },
+        {
+            "slug": "nungwi-baraka-aquarium-coast-tour",
+            "url": "/safari/nungwi-baraka-aquarium-coast-tour/",
+            "category": "day-tours",
+            "primary_keyword": "nungwi turtle aquarium and beach day trip",
+            "search_intent": "Day trip to Nungwi sea turtle lagoon and northern non-tidal beaches",
+            "meta_title": "Nungwi Sea Turtle Sanctuary & Beach Tour | Chacha Zanzibar",
+            "h1": "Nungwi Green Sea Turtle Sanctuary & Northern Coast Day",
+            "price_usd": 68
+        },
+        {
+            "slug": "matemwe-kitesurf-coral-reef-escape",
+            "url": "/safari/matemwe-kitesurf-coral-reef-escape/",
+            "category": "day-tours",
+            "primary_keyword": "matemwe coral lagoon day excursion",
+            "search_intent": "Quiet northeast Matemwe beach & low-tide outer reef walk excursion",
+            "meta_title": "Matemwe Reef Lagoon & Village Coast Tour | Chacha Zanzibar",
+            "h1": "Matemwe Serene Reef Lagoon & Spice Coast Day Trip",
+            "price_usd": 72
+        },
+        {
+            "slug": "the-rock-restaurant-michamvi-sunset",
+            "url": "/safari/the-rock-restaurant-michamvi-sunset/",
+            "category": "day-tours",
+            "primary_keyword": "michamvi peninsula sunset and rock dining transfer",
+            "search_intent": "Private Michamvi sunset lounge and iconic Rock Restaurant Pingwe transfer tour",
+            "meta_title": "Michamvi Sunset & Pingwe Coast Transfer | Chacha Zanzibar",
+            "h1": "Pingwe Ocean Rock & Michamvi Sunset Peninsula Tour",
+            "price_usd": 65
+        },
+        {
+            "slug": "arusha-materuni-coffee-waterfall-day-trip",
+            "url": "/safari/arusha-materuni-coffee-waterfall-day-trip/",
+            "category": "day-tours",
+            "primary_keyword": "materuni waterfall and Kilimanjaro coffee day tour",
+            "search_intent": "Day trip to Materuni waterfalls, Chagga coffee farm & Kikuletwa Chemka hot springs",
+            "meta_title": "Materuni Waterfall & Kilimanjaro Coffee Tour | Chacha",
+            "h1": "Materuni Waterfall & Chagga Kilimanjaro Coffee Day Tour",
+            "price_usd": 115
+        },
+        {
+            "slug": "mnemba-island-private-luxury-escape",
+            "url": "/safari/mnemba-island-private-luxury-escape/",
+            "category": "luxury-experiences",
+            "primary_keyword": "mnemba island private luxury retreat zanzibar",
+            "search_intent": "Ultra-luxury barefoot private island stay & marine concierge off Zanzibar",
+            "meta_title": "Mnemba Island Luxury Private Villa Zanzibar | Chacha Safaris",
+            "h1": "Mnemba Island Private Barefoot Villa Luxury Retreat",
+            "price_usd": 4200
+        },
+        {
+            "slug": "nungwi-private-catamaran-yacht-charter",
+            "url": "/safari/nungwi-private-catamaran-yacht-charter/",
+            "category": "luxury-experiences",
+            "primary_keyword": "private luxury yacht charter nungwi zanzibar",
+            "search_intent": "Private day/evening luxury yacht & catamaran charter from Nungwi",
+            "meta_title": "Private Luxury Catamaran Yacht Charter Nungwi | Chacha",
+            "h1": "Nungwi Private Luxury Catamaran & Chef Ocean Charter",
+            "price_usd": 980
+        },
+        {
+            "slug": "stone-town-heritage-mansion-suite-stay",
+            "url": "/safari/stone-town-heritage-mansion-suite-stay/",
+            "category": "luxury-experiences",
+            "primary_keyword": "stone town luxury boutique palace stay",
+            "search_intent": "Luxury 3-day Omani heritage hotel & historian culinary package in Stone Town",
+            "meta_title": "Stone Town Luxury Omani Mansion Stay | Chacha Safaris",
+            "h1": "Stone Town Restored Omani Mansion Boutique Escape",
+            "price_usd": 1190
+        },
+        {
+            "slug": "pemba-island-luxury-reef-hideaway",
+            "url": "/safari/pemba-island-luxury-reef-hideaway/",
+            "category": "luxury-experiences",
+            "primary_keyword": "pemba island luxury eco dive retreat",
+            "search_intent": "Luxury 4-day fly-in island eco-suite and Misali Reef diving on Pemba Island",
+            "meta_title": "Pemba Island Luxury Eco Retreat & Diving | Chacha Safaris",
+            "h1": "Pemba Emerald Island Luxury Eco-Lodge & Reef Sanctuary",
+            "price_usd": 2350
+        },
+        {
+            "slug": "mafia-island-whale-shark-luxury-fly-in",
+            "url": "/safari/mafia-island-whale-shark-luxury-fly-in/",
+            "category": "luxury-experiences",
+            "primary_keyword": "mafia island luxury whale shark fly in",
+            "search_intent": "Luxury fly-in Mafia Island marine lodge & whale shark ocean expedition",
+            "meta_title": "Mafia Island Luxury Whale Shark Fly-In | Chacha Safaris",
+            "h1": "Mafia Island Chole Bay Boutique Lodge & Whale Shark Fly-In",
+            "price_usd": 2190
+        },
+        {
+            "slug": "kilindi-kendwa-cliffside-honeymoon",
+            "url": "/safari/kilindi-kendwa-cliffside-honeymoon/",
+            "category": "luxury-experiences",
+            "primary_keyword": "kendwa cliffside luxury honeymoon package",
+            "search_intent": "Romantic luxury honeymoon pavilion package in Kendwa",
+            "meta_title": "Kendwa Luxury Cliffside Honeymoon Zanzibar | Chacha Safaris",
+            "h1": "Kendwa Cliffside Plunge-Pool Luxury Honeymoon Package",
+            "price_usd": 2480
+        },
+        {
+            "slug": "pongwe-boutique-oceanfront-wellness",
+            "url": "/safari/pongwe-boutique-oceanfront-wellness/",
+            "category": "luxury-experiences",
+            "primary_keyword": "zanzibar luxury oceanfront wellness retreat",
+            "search_intent": "Slow-paced luxury spa and oceanfront infinity relaxation package on East Coast",
+            "meta_title": "Zanzibar Boutique Oceanfront Spa Retreat | Chacha Safaris",
+            "h1": "Pongwe Oceanfront Cliff & Spa Wellness Retreat",
+            "price_usd": 1890
+        },
+        {
+            "slug": "paje-kite-luxury-villa-escape",
+            "url": "/safari/paje-kite-luxury-villa-escape/",
+            "category": "luxury-experiences",
+            "primary_keyword": "paje luxury beachfront villa holiday",
+            "search_intent": "Private staffed beachfront luxury villa and lagoon watersports stay in Paje",
+            "meta_title": "Paje Luxury Beachfront Villa Stay Zanzibar | Chacha",
+            "h1": "Paje Turquoise Lagoon Private Beachfront Villa",
+            "price_usd": 1760
+        },
+        {
+            "slug": "serengeti-mobile-luxury-fly-in-zanzibar",
+            "url": "/safari/serengeti-mobile-luxury-fly-in-zanzibar/",
+            "category": "luxury-experiences",
+            "primary_keyword": "fly in serengeti luxury safari and zanzibar",
+            "search_intent": "High-end light-aircraft fly-in Serengeti tented suite to Zanzibar villa",
+            "meta_title": "Fly-In Serengeti Luxury Safari & Zanzibar | Chacha Safaris",
+            "h1": "Executive Fly-In Serengeti & Zanzibar Villa Odyssey",
+            "price_usd": 4650
+        },
+        {
+            "slug": "ngorongoro-crater-rim-honeymoon-luxury",
+            "url": "/safari/ngorongoro-crater-rim-honeymoon-luxury/",
+            "category": "luxury-experiences",
+            "primary_keyword": "ngorongoro crater rim luxury safari honeymoon",
+            "search_intent": "Luxury romantic crater-edge fireplace suite safari in Ngorongoro & Manyara",
+            "meta_title": "Ngorongoro Crater Rim Luxury Honeymoon | Chacha Safaris",
+            "h1": "Ngorongoro Caldera Rim Luxury Honeymoon Safari",
+            "price_usd": 3490
+        },
+        {
+            "slug": "tarangire-treetop-private-elephant-suite",
+            "url": "/safari/tarangire-treetop-private-elephant-suite/",
+            "category": "luxury-experiences",
+            "primary_keyword": "tarangire luxury lodge private elephant safari",
+            "search_intent": "Luxury baobab treetop suites and night game drives in Tarangire",
+            "meta_title": "Tarangire Treetop Luxury Elephant Safari | Chacha",
+            "h1": "Tarangire Elevated Baobab Suites & Night Safari Luxury",
+            "price_usd": 2790
+        },
+        {
+            "slug": "selous-nyerere-fly-in-luxury-zanzibar",
+            "url": "/safari/selous-nyerere-fly-in-luxury-zanzibar/",
+            "category": "luxury-experiences",
+            "primary_keyword": "nyerere selous luxury boat safari to zanzibar",
+            "search_intent": "Luxury southern circuit Rufiji boat safari paired with a direct flight to Zanzibar",
+            "meta_title": "Nyerere Selous Luxury Boat Safari & Zanzibar | Chacha",
+            "h1": "Nyerere (Selous) River Luxury Boat Safari + Zanzibar",
+            "price_usd": 3680
+        },
+        {
+            "slug": "kilimanjaro-7-day-machame-route",
+            "url": "/safari/kilimanjaro-7-day-machame-route/",
+            "category": "hiking-trekking",
+            "primary_keyword": "kilimanjaro 7 day machame route climb",
+            "search_intent": "7-day Kilimanjaro climb itinerary via Shira, Lava Tower & Barafu",
+            "meta_title": "Kilimanjaro 7-Day Machame Route Climb | Chacha Safaris",
+            "h1": "Mount Kilimanjaro 7-Day Machame Scenic Summit Trek",
+            "price_usd": 2180
+        },
+        {
+            "slug": "kilimanjaro-8-day-lemosho-route",
+            "url": "/safari/kilimanjaro-8-day-lemosho-route/",
+            "category": "hiking-trekking",
+            "primary_keyword": "kilimanjaro 8 day lemosho route trek",
+            "search_intent": "Highest success 8-day western Lemosho route climb on Kilimanjaro",
+            "meta_title": "Kilimanjaro 8-Day Lemosho Route Trek | Chacha Safaris",
+            "h1": "Mount Kilimanjaro 8-Day Lemosho Glacier Panorama Route",
+            "price_usd": 2490
+        },
+        {
+            "slug": "kilimanjaro-6-day-marangu-hut-route",
+            "url": "/safari/kilimanjaro-6-day-marangu-hut-route/",
+            "category": "hiking-trekking",
+            "primary_keyword": "kilimanjaro 6 day marangu hut trek",
+            "search_intent": "Classic A-frame timber hut accommodation trek up Kilimanjaro Marangu",
+            "meta_title": "Kilimanjaro 6-Day Marangu Hut Trek | Chacha Safaris",
+            "h1": "Kilimanjaro 6-Day Marangu Timber Huts Comfort Route",
+            "price_usd": 1890
+        },
+        {
+            "slug": "kilimanjaro-7-day-rongai-northern-route",
+            "url": "/safari/kilimanjaro-7-day-rongai-northern-route/",
+            "category": "hiking-trekking",
+            "primary_keyword": "kilimanjaro 7 day rongai route climb",
+            "search_intent": "Quiet dry northern slope Rongai climb on Mount Kilimanjaro",
+            "meta_title": "Kilimanjaro 7-Day Rongai Northern Route | Chacha Safaris",
+            "h1": "Kilimanjaro 7-Day Rongai Quiet Northern Approach",
+            "price_usd": 2240
+        },
+        {
+            "slug": "mount-meru-4-day-crater-rim-trek",
+            "url": "/safari/mount-meru-4-day-crater-rim-trek/",
+            "category": "hiking-trekking",
+            "primary_keyword": "mount meru 4 day summit climb",
+            "search_intent": "Armed ranger escorted Mount Meru volcanic crater rim 4-day hike",
+            "meta_title": "Mount Meru 4-Day Climb Tanzania | Chacha The Ambassador",
+            "h1": "Mount Meru 4-Day Socialist Peak & Ash Cone Trek",
+            "price_usd": 1180
+        },
+        {
+            "slug": "5-day-bush-walking-safari",
+            "url": "/safari/5-day-bush-walking-safari/",
+            "category": "hiking-trekking",
+            "primary_keyword": "armed ranger bush walking safari tanzania",
+            "search_intent": "Multi-day guided wilderness foot safari with armed TAWA & TANAPA rangers",
+            "meta_title": "5-Day Armed Bush Walking Safari Tanzania | Chacha Safaris",
+            "h1": "5-Day Armed Ranger Bush Walking Safari (\"No Risk No Reward\")",
+            "price_usd": 1450
+        },
+        {
+            "slug": "ol-doinyo-lengai-natron-3-day-trek",
+            "url": "/safari/ol-doinyo-lengai-natron-3-day-trek/",
+            "category": "hiking-trekking",
+            "primary_keyword": "ol doinyo lengai volcano night climb",
+            "search_intent": "Adventurous night hike up active Ol Doinyo Lengai volcano at Lake Natron",
+            "meta_title": "Ol Doinyo Lengai Volcano Night Climb | Chacha Safaris",
+            "h1": "Ol Doinyo Lengai Volcano & Lake Natron Flamingos Trek",
+            "price_usd": 890
+        },
+        {
+            "slug": "empakaai-highlands-to-natron-3-day-hike",
+            "url": "/safari/empakaai-highlands-to-natron-3-day-hike/",
+            "category": "hiking-trekking",
+            "primary_keyword": "empakaai crater to lake natron walking trek",
+            "search_intent": "Multi-day Maasai highland ridge hike descending Empakaai Crater to Natron",
+            "meta_title": "Empakaai Crater to Lake Natron Trek | Chacha Safaris",
+            "h1": "Empakaai Crater to Lake Natron Maasai Ridge Trek",
+            "price_usd": 1080
+        },
+        {
+            "slug": "usambara-mountains-4-day-lushoto-hike",
+            "url": "/safari/usambara-mountains-4-day-lushoto-hike/",
+            "category": "hiking-trekking",
+            "primary_keyword": "usambara mountains lushoto hiking tour",
+            "search_intent": "Scenic cool rainforest & viewpoint hiking expedition in Usambara Lushoto",
+            "meta_title": "Usambara Mountains Lushoto Hiking Tour | Chacha Safaris",
+            "h1": "Usambara Mountains & Irente Viewpoint 4-Day Rainforest Hike",
+            "price_usd": 890
+        },
+        {
+            "slug": "udzungwa-mountains-3-day-sanje-waterfall-trek",
+            "url": "/safari/udzungwa-mountains-3-day-sanje-waterfall-trek/",
+            "category": "hiking-trekking",
+            "primary_keyword": "udzungwa mountains sanje waterfalls hike",
+            "search_intent": "Rainforest biodiversity primate trek & 170m Sanje Waterfall hike in Udzungwa",
+            "meta_title": "Udzungwa Sanje Waterfall Hike Tanzania | Chacha Safaris",
+            "h1": "Udzungwa Mountains & Sanje 170m Waterfall Rainforest Trek",
+            "price_usd": 760
+        },
+        {
+            "slug": "jozani-chwaka-bay-mangrove-trail-hike",
+            "url": "/safari/jozani-chwaka-bay-mangrove-trail-hike/",
+            "category": "hiking-trekking",
+            "primary_keyword": "jozani forest chwaka mangrove nature walk",
+            "search_intent": "Extended full-day ecological forest & coastal boardwalk hike across Jozani Bay",
+            "meta_title": "Jozani Forest & Chwaka Mangrove Trail Hike | Chacha",
+            "h1": "Jozani to Chwaka Bay Extended Ecological & Mangrove Trail",
+            "price_usd": 105
+        },
+        {
+            "slug": "kendwa-nungwi-low-tide-coral-cliff-walk",
+            "url": "/safari/kendwa-nungwi-low-tide-coral-cliff-walk/",
+            "category": "hiking-trekking",
+            "primary_keyword": "nungwi to kendwa coastal geological walk",
+            "search_intent": "Scenic guided low-tide coastal fossil coral headland hike between Kendwa & Nungwi",
+            "meta_title": "Kendwa to Nungwi Coastal Reef Walk | Chacha Zanzibar",
+            "h1": "Kendwa to Nungwi Low-Tide Coral Cliff & Lighthouse Walk",
+            "price_usd": 50
+        },
+        {
+            "slug": "stone-town-private-walking-tour",
+            "url": "/safari/stone-town-private-walking-tour/",
+            "category": "zanzibar-culture",
+            "primary_keyword": "stone town historical walking tour zanzibar",
+            "search_intent": "Private historian guided UNESCO Stone Town walking tour",
+            "meta_title": "Stone Town Private Historical Walking Tour | Chacha Zanzibar",
+            "h1": "Stone Town UNESCO Alleys, Doors & Living History Walk",
+            "price_usd": 55
+        },
+        {
+            "slug": "kizimbani-organic-spice-cooking-tour",
+            "url": "/safari/kizimbani-organic-spice-cooking-tour/",
+            "category": "zanzibar-culture",
+            "primary_keyword": "zanzibar spice farm and swahili cooking class",
+            "search_intent": "Organic spice plantation walk paired with wood-fire Swahili culinary class",
+            "meta_title": "Zanzibar Spice Farm Tour & Swahili Cooking Class | Chacha",
+            "h1": "Kizimbani Organic Spice Farm & Swahili Cooking Experience",
+            "price_usd": 80
+        },
+        {
+            "slug": "nungwi-traditional-dhow-boatyard-tour",
+            "url": "/safari/nungwi-traditional-dhow-boatyard-tour/",
+            "category": "zanzibar-culture",
+            "primary_keyword": "nungwi traditional dhow boatbuilding tour",
+            "search_intent": "Cultural boatbuilding heritage tour with master Swahili shipwrights in Nungwi",
+            "meta_title": "Nungwi Dhow Boatbuilding Heritage Tour | Chacha Zanzibar",
+            "h1": "Nungwi Master Dhow Boatyard & Village Artisan Trail",
+            "price_usd": 60
+        },
+        {
+            "slug": "forodhani-street-food-market-culinary-walk",
+            "url": "/safari/forodhani-street-food-market-culinary-walk/",
+            "category": "zanzibar-culture",
+            "primary_keyword": "forodhani night food market tour stone town",
+            "search_intent": "Chef-vetted evening street food tasting tour at Stone Town Forodhani Gardens",
+            "meta_title": "Forodhani Night Food Market Tasting Tour | Chacha Zanzibar",
+            "h1": "Forodhani Evening Market & Stone Town Street-Food Walk",
+            "price_usd": 65
+        },
+        {
+            "slug": "jambiani-seaweed-womens-cooperative-visit",
+            "url": "/safari/jambiani-seaweed-womens-cooperative-visit/",
+            "category": "zanzibar-culture",
+            "primary_keyword": "jambiani women seaweed farming tour zanzibar",
+            "search_intent": "Community ethical visit to women-run intertidal seaweed farm and soap studio in Jambiani",
+            "meta_title": "Jambiani Women Seaweed Farm Cultural Tour | Chacha Zanzibar",
+            "h1": "Jambiani Women’s Seaweed Farm & Herbal Craft Co-Op",
+            "price_usd": 55
+        },
+        {
+            "slug": "tumbatu-rural-island-heritage-sailing",
+            "url": "/safari/tumbatu-rural-island-heritage-sailing/",
+            "category": "zanzibar-culture",
+            "primary_keyword": "tumbatu island authentic cultural tour",
+            "search_intent": "Permission-arranged traditional dhow cultural visit to remote Tumbatu Island",
+            "meta_title": "Tumbatu Island Traditional Cultural Tour | Chacha Zanzibar",
+            "h1": "Tumbatu Remote Island Cultural Sail & Fisherman Community",
+            "price_usd": 115
+        },
+        {
+            "slug": "mangapwani-coral-cavern-heritage-trail",
+            "url": "/safari/mangapwani-coral-cavern-heritage-trail/",
+            "category": "zanzibar-culture",
+            "primary_keyword": "mangapwani coral cave historical tour zanzibar",
+            "search_intent": "Guided historical trip to Mangapwani coral cave, slave chambers & quiet beaches",
+            "meta_title": "Mangapwani Coral Cave & Historical Tour | Chacha Zanzibar",
+            "h1": "Mangapwani Ancient Coral Spring Cave & Historical Chambers",
+            "price_usd": 65
+        },
+        {
+            "slug": "kidichi-persian-baths-maruhubi-palace",
+            "url": "/safari/kidichi-persian-baths-maruhubi-palace/",
+            "category": "zanzibar-culture",
+            "primary_keyword": "kidichi persian baths and maruhubi ruins tour",
+            "search_intent": "Omani Sultanate architectural trail of Kidichi Persian Baths & Maruhubi Palace ruins",
+            "meta_title": "Kidichi Persian Baths & Maruhubi Ruins Tour | Chacha",
+            "h1": "Kidichi Sultanate Persian Baths & Maruhubi Palace Trail",
+            "price_usd": 62
+        },
+        {
+            "slug": "makunduchi-south-village-ngoma-drumming",
+            "url": "/safari/makunduchi-south-village-ngoma-drumming/",
+            "category": "zanzibar-culture",
+            "primary_keyword": "makunduchi southern village heritage tour",
+            "search_intent": "Southern Zanzibar Mwaka Kogwa festival village walk & percussion arts tour",
+            "meta_title": "Makunduchi South Village Heritage Tour | Chacha Zanzibar",
+            "h1": "Makunduchi Cultural Village, Pottery & Ngoma Rhythms",
+            "price_usd": 70
+        },
+        {
+            "slug": "chumbe-island-coral-eco-conservation-day",
+            "url": "/safari/chumbe-island-coral-eco-conservation-day/",
+            "category": "zanzibar-culture",
+            "primary_keyword": "chumbe island eco coral sanctuary tour",
+            "search_intent": "Strictly limited eco-conservation day excursion to Chumbe Island Coral Park",
+            "meta_title": "Chumbe Island Coral Park Eco Tour | Chacha Zanzibar",
+            "h1": "Chumbe Island Protected Coral Park & Zero-Impact Eco Day",
+            "price_usd": 165
+        },
+        {
+            "slug": "mtoni-palace-princess-salme-heritage-trail",
+            "url": "/safari/mtoni-palace-princess-salme-heritage-trail/",
+            "category": "zanzibar-culture",
+            "primary_keyword": "mtoni palace ruins stone town history",
+            "search_intent": "Literary & architectural historical excursion to Princess Salme’s 1828 Mtoni Palace",
+            "meta_title": "Mtoni Palace Ruins & Princess Salme Tour | Chacha Zanzibar",
+            "h1": "Mtoni Palace Coastal Ruins & Princess Salme Literary Trail",
+            "price_usd": 58
+        },
+        {
+            "slug": "stone-town-swahili-music-art-galleries",
+            "url": "/safari/stone-town-swahili-music-art-galleries/",
+            "category": "zanzibar-culture",
+            "primary_keyword": "stone town swahili music and art trail",
+            "search_intent": "Acoustic taarab music academy visit & Tingatinga / Zanzibar art galleries walk",
+            "meta_title": "Stone Town Taarab Music & Art Galleries Tour | Chacha",
+            "h1": "Stone Town Taarab Music & Contemporary Zanzibar Art Trail",
+            "price_usd": 68
+        },
+        {
+            "slug": "7-day-northern-circuit-big-5",
+            "url": "/safari/7-day-northern-circuit-big-5/",
+            "category": "northern-circuit",
+            "primary_keyword": "7 day northern circuit big 5 safari",
+            "search_intent": "Complete 7-day private Northern Circuit Tanzania Big 5 lodge & tented safari",
+            "meta_title": "7-Day Northern Circuit Big 5 Safari | Chacha Safaris",
+            "h1": "7-Day Northern Circuit Signature Big 5 Safari",
+            "price_usd": 1980
+        },
+        {
+            "slug": "8-day-great-migration-mara-river",
+            "url": "/safari/8-day-great-migration-mara-river/",
+            "category": "northern-circuit",
+            "primary_keyword": "8 day great migration mara river safari",
+            "search_intent": "Dedicated 8-day mobile camp safari timed to Northern Serengeti Mara River crossings",
+            "meta_title": "8-Day Great Migration & Mara River Safari | Chacha",
+            "h1": "8-Day Great Migration & Mara River Crossings Safari",
+            "price_usd": 2450
+        },
+        {
+            "slug": "6-day-ngorongoro-tarangire",
+            "url": "/safari/6-day-ngorongoro-tarangire/",
+            "category": "northern-circuit",
+            "primary_keyword": "6 day ngorongoro crater and tarangire safari",
+            "search_intent": "Balanced 6-day private Northern Circuit safari ideal for shorter leaves & crater focus",
+            "meta_title": "6-Day Ngorongoro, Serengeti & Tarangire Safari | Chacha",
+            "h1": "6-Day Ngorongoro Crater, Serengeti & Tarangire Safari",
+            "price_usd": 1790
+        },
+        {
+            "slug": "4-day-maasai-hadzabe-culture",
+            "url": "/safari/4-day-maasai-hadzabe-culture/",
+            "category": "northern-circuit",
+            "primary_keyword": "4 day maasai and hadzabe cultural safari",
+            "search_intent": "Authentic indigenous Maasai & Lake Eyasi Hadzabe hunter-gatherer immersion tour",
+            "meta_title": "4-Day Maasai & Hadzabe Cultural Safari | Chacha Safaris",
+            "h1": "4-Day Indigenous Cultural Immersion: Maasai & Hadzabe",
+            "price_usd": 1150
+        },
+        {
+            "slug": "10-day-serengeti-zanzibar",
+            "url": "/safari/10-day-serengeti-zanzibar/",
+            "category": "northern-circuit",
+            "primary_keyword": "10 day serengeti safari and zanzibar beach",
+            "search_intent": "All-in-one 10-day Tanzania Bush to Beach luxury Serengeti & Zanzibar honeymoon/family trip",
+            "meta_title": "10-Day Serengeti Safari & Zanzibar Beach Holiday | Chacha",
+            "h1": "10-Day Bush to Beach: Serengeti, Ngorongoro & Zanzibar",
+            "price_usd": 2890
+        },
+        {
+            "slug": "3-day-manyara-ngorongoro-quick-safari",
+            "url": "/safari/3-day-manyara-ngorongoro-quick-safari/",
+            "category": "northern-circuit",
+            "primary_keyword": "3 day lake manyara and ngorongoro short safari",
+            "search_intent": "Express 3-day big game fly-or-drive safari ideal add-on from Zanzibar stays",
+            "meta_title": "3-Day Tarangire & Ngorongoro Express Safari | Chacha",
+            "h1": "3-Day Quick Escape: Lake Manyara, Tarangire & Ngorongoro",
+            "price_usd": 960
+        },
+        {
+            "slug": "5-day-ndutu-migration-calving-safari",
+            "url": "/safari/5-day-ndutu-migration-calving-safari/",
+            "category": "northern-circuit",
+            "primary_keyword": "ndutu serengeti migration calving safari",
+            "search_intent": "Seasonal Jan–Mar Southern Serengeti & Ndutu wildebeest birthing & cheetah safari",
+            "meta_title": "5-Day Ndutu Migration Calving Season Safari | Chacha",
+            "h1": "5-Day Ndutu Southern Serengeti Calving & Cheetah Safari",
+            "price_usd": 1750
+        },
+        {
+            "slug": "9-day-serengeti-photographer-private-expedition",
+            "url": "/safari/9-day-serengeti-photographer-private-expedition/",
+            "category": "northern-circuit",
+            "primary_keyword": "private wildlife photography safari serengeti",
+            "search_intent": "Dedicated photographer-focused 9-day Serengeti & Crater slow-travel expedition",
+            "meta_title": "Private Wildlife Photography Safari Serengeti | Chacha",
+            "h1": "9-Day Dedicated Wildlife Photographer Private Expedition",
+            "price_usd": 3150
+        },
+        {
+            "slug": "4-day-tarangire-manyara-serengeti-taster",
+            "url": "/safari/4-day-tarangire-manyara-serengeti-taster/",
+            "category": "northern-circuit",
+            "primary_keyword": "4 day northern tanzania classic game drive",
+            "search_intent": "Four-day classic wildlife drive connecting Tarangire, Serengeti & Ngorongoro",
+            "meta_title": "4-Day Northern Tanzania Classic Game Drive | Chacha",
+            "h1": "4-Day Classic Express: Tarangire, Serengeti & Ngorongoro",
+            "price_usd": 1390
+        },
+        {
+            "slug": "12-day-grand-tanzania-safari-pemba-dive",
+            "url": "/safari/12-day-grand-tanzania-safari-pemba-dive/",
+            "category": "northern-circuit",
+            "primary_keyword": "12 day grand northern circuit and pemba island",
+            "search_intent": "Ultimate 12-day comprehensive Northern Circuit safari paired with pristine Pemba Island",
+            "meta_title": "12-Day Grand Tanzania Safari & Pemba Island | Chacha",
+            "h1": "12-Day Grand Northern Circuit & Remote Pemba Island Escape",
+            "price_usd": 4190
+        },
+        {
+            "slug": "2-day-tarangire-ngorongoro-weekend-escape",
+            "url": "/safari/2-day-tarangire-ngorongoro-weekend-escape/",
+            "category": "northern-circuit",
+            "primary_keyword": "2 day tarangire and ngorongoro overnight",
+            "search_intent": "2-day overnight quick private wildlife safari from Arusha or Zanzibar",
+            "meta_title": "2-Day Tarangire & Ngorongoro Overnight Safari | Chacha",
+            "h1": "2-Day Overnight Highlight: Tarangire & Ngorongoro",
+            "price_usd": 690
+        },
+        {
+            "slug": "6-day-lake-eyasi-serengeti-grumeti-route",
+            "url": "/safari/6-day-lake-eyasi-serengeti-grumeti-route/",
+            "category": "northern-circuit",
+            "primary_keyword": "grumeti river and lake eyasi safari",
+            "search_intent": "May–July western corridor Grumeti migration river safari + Lake Eyasi cultural walk",
+            "meta_title": "Grumeti River Migration & Lake Eyasi Safari | Chacha",
+            "h1": "6-Day Western Serengeti Grumeti Crossings & Eyasi Safari",
+            "price_usd": 2090
+        }
+    ]
+}

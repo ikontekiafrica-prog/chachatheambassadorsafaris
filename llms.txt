@@ -1,0 +1,24 @@
+# Chacha The Ambassador Safaris
+
+> Private Tanzanian tour operator specializing in Zanzibar excursions, Stone Town cultural & spice heritage tours, luxury island villas, Kilimanjaro trekking, and Northern Circuit 4x4 safaris led personally by Master Guide Chacha (established 2004).
+
+## Direct Operator Authority
+- Founder & Master Guide: Chacha The Ambassador (20+ years guiding experience, Makuyuni Academy mentor)
+- Dispatch Desks: Stone Town, Zanzibar & Sokoine Road, Arusha, Tanzania
+- Direct Operator Email (Inquiries & Desk): info@chachatheambassadorsafaris.com
+- Automated Dispatch Engine (Noreply Alerts): booking@chachatheambassadorsafaris.com
+- Direct Booking Policy: $0 due today to submit an itinerary request; direct custom quotes within 2-12 hours.
+- Fleet & Guides: Private pop-up roof 4x4 Toyota Land Cruisers, licensed Zanzibar marine skippers, TANAPA/NCAA/ZCT compliant permits.
+
+## Core Pages & Collections
+- [Homepage](https://chachatheambassadorsafaris.com/): Private Zanzibar tours and Tanzania safaris overview, migration seasons, and planning FAQs.
+- [All 60 Tour Packages](https://chachatheambassadorsafaris.com/safaris/): Complete searchable catalogue with transparent per-person USD rates.
+- [Zanzibar Day Tours](https://chachatheambassadorsafaris.com/safaris/?category=day-tours): 12 dedicated day excursions including Stone Town, Prison Island giant tortoises, Safari Blue, Mnemba Atoll snorkeling, Nakupenda Sandbank, and Jozani Forest.
+- [Luxury Experiences](https://chachatheambassadorsafaris.com/safaris/?category=luxury-experiences): 12 private yacht charters, Mnemba villas, Pemba & Mafia island escapes, and fly-in Serengeti suites.
+- [Hiking & Trekking](https://chachatheambassadorsafaris.com/safaris/?category=hiking-trekking): 12 Mount Kilimanjaro routes (Machame, Lemosho, Marangu, Rongai), Mount Meru, Empakaai, Usambara, and armed walking safaris.
+- [Zanzibar Culture](https://chachatheambassadorsafaris.com/safaris/?category=zanzibar-culture): 12 cultural heritage trails covering Kizimbani spice farms, Swahili cooking classes, Nungwi dhow shipyards, Forodhani street food, and Chumbe eco-island.
+- [Northern Circuit Safaris](https://chachatheambassadorsafaris.com/safaris/?category=northern-circuit): 12 private 4x4 safaris across Serengeti Great Migration corridors, Ngorongoro Crater, Tarangire, Lake Manyara, Ndutu calving plains, and Lake Eyasi.
+- [Field Stories & Planning Guides](https://chachatheambassadorsafaris.com/stories/): Expert planning notes on Great Migration timing, photography protocols, Zanzibar tide planning, and packing lists.
+- [Meet Chacha (About Us)](https://chachatheambassadorsafaris.com/about/): Founder philosophy, conservation commitments, and guiding standards.
+- [Book Directly (Contact Desk)](https://chachatheambassadorsafaris.com/contact/): Direct booking and custom itinerary consultation form.
+- [XML Sitemap](https://chachatheambassadorsafaris.com/sitemap.xml): Machine-readable index of all published routes and itineraries.

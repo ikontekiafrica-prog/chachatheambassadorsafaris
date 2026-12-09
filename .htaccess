@@ -1,0 +1,68 @@
+# ==========================================================================
+# CHACHA THE AMBASSADOR SAFARIS — APACHE PRODUCTION & CLEAN URL CONFIG
+# ==========================================================================
+
+Options -Indexes
+DirectoryIndex index.php index.html
+ErrorDocument 404 /404.php
+
+# Block web access to sensitive configuration, app source, seed & raw media folders
+<FilesMatch "(^\.env|^\.gitignore|composer\.(json|lock)|readme\.txt)$">
+  Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Protect internal directories even before file resolution
+  RewriteRule ^(app|database|data|picha)(/.*)?$ - [F,L,NC]
+
+  # Canonical HTTPS redirect (Uncomment once SSL certificate is live)
+  # RewriteCond %{HTTPS} !=on [OR]
+  # RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
+  # RewriteRule ^(.*)$ https://chachatheambassadorsafaris.com/$1 [R=301,L]
+
+  # 301 Redirect Legacy .html Pages to Canonical Clean URLs
+  RewriteRule ^index\.html$ / [R=301,L,NC]
+  RewriteRule ^about\.html$ /about/ [R=301,L,NC]
+  RewriteRule ^travel_destination\.html$ /safaris/ [R=301,L,NC]
+  RewriteRule ^blog\.html$ /stories/ [R=301,L,NC]
+  RewriteRule ^contact\.html$ /contact/ [R=301,L,NC]
+  RewriteRule ^privacy-policy\.html$ /privacy-policy/ [R=301,L,NC]
+  RewriteRule ^terms-and-conditions\.html$ /terms-and-conditions/ [R=301,L,NC]
+
+  # Serve /admin directly if requested
+  RewriteRule ^admin/?$ admin/index.php [L,QSA,NC]
+
+  # Clean Public PHP Routes
+  RewriteRule ^about/?$ about.php [L,QSA,NC]
+  RewriteRule ^safaris/?$ safaris.php [L,QSA,NC]
+  RewriteRule ^safari/([a-z0-9\-]+)/?$ safari.php?slug=$1 [L,QSA,NC]
+  RewriteRule ^stories/?$ stories.php [L,QSA,NC]
+  RewriteRule ^stories/([a-z0-9\-]+)/?$ story.php?slug=$1 [L,QSA,NC]
+  RewriteRule ^contact/?$ contact.php [L,QSA,NC]
+  RewriteRule ^privacy-policy/?$ privacy-policy.php [L,QSA,NC]
+  RewriteRule ^terms-and-conditions/?$ terms-and-conditions.php [L,QSA,NC]
+  RewriteRule ^sitemap\.xml$ sitemap.php [L,NC]
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json application/xml image/svg+xml
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpg "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+</IfModule>
