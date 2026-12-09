@@ -447,119 +447,6 @@
     }
   };
 
-  /* --------------------------------------------------------------------------
-     BUSH STORIES & FIELD ARTICLES CATALOG
-     -------------------------------------------------------------------------- */
-  var BLOG_ARTICLES = {
-    'reading-the-dust': {
-      slug: 'reading-the-dust-maasai-lion-tracking',
-      category: 'Wildlife Tracking • Serengeti',
-      title: 'Reading the Dust: How a Maasai Guide Tracks Lions in the Serengeti',
-      meta: 'By Chacha The Ambassador Guide • 20+ Years Master Guide • 6 Min Read',
-      aeoAnswer: 'Key Takeaway: Authentic Maasai lion tracking starts at dawn before vehicle tracks disturb red volcanic clay — combining pugmark spacing, guinea fowl & impala alarm calls, and patient downwind positioning.',
-      heroImage: 'img/safari/gallery-chacha-bush.jpg',
-      lead: 'To the untrained eye, the red volcanic dust of the Central Serengeti is just dirt. To a Maasai who has lived alongside apex predators for generations, it is an open ledger of life and death written under the acacia thorn trees.',
-      body: [
-        'At dawn, before the morning sun bakes the earth into hard clay, animal tracks remain crisp and honest. As a guide, the first thing I look for is not the animal itself, but the language of the ground. Has a pride of lions walked past during the night? Did cubs tumble behind the lionesses? Or are the pugmarks spaced wide and deep in a determined hunt?',
-        'QUOTE::In the wild, there is no room for ego. Nature reveals its secrets only to those who have the patience to sit still, listen to the oxpecker birds, and read the ground.',
-        'H3::The Rhythm of the Acacia Savanna',
-        'Many travelers arrive on safari expecting their driver to race from one radio call to another. Yet speeding through the bush guarantees you miss its soul. When we switch off the Land Cruiser engine beneath a lone umbrella acacia, the savanna slowly resumes its private conversation.',
-        'First, the helmeted guinea fowl erupt in sharp metallic chatter — warning that a spotted predator is moving through the lugga. Moments later, impalas pivot their ears toward the long grass, white tails flashing. By reading these micro-cues, we do not merely stumble upon lions; we anticipate where they will step into golden morning light five minutes before they appear.',
-        'IMAGES::img/safari/tour-serengeti-elephants.jpg|Serengeti wildlife along open plains::img/safari/chacha-maasai-rubega-portrait.jpg|Chacha in traditional Maasai Rubega',
-        'H3::Carrying Ancestral Bushcraft Forward',
-        'When I wear my traditional red Rubega shuka in the wilderness, it is never a costume. It is my living identity as a proud Tanzanian Maasai. Today we carry cameras and Nikon binoculars rather than spears, yet the ancient bond of respect between tracker, wildlife, and guest remains timeless.'
-      ]
-    },
-    'armed-ranger-bush-walks': {
-      slug: 'armed-ranger-bush-walks',
-      category: 'Conservation & TAWA • Walking Safaris',
-      title: 'Why Armed Ranger Bush Walks Are The Ultimate Sensory Safari',
-      meta: 'By Chacha The Ambassador Guide • TAWA Permitted Specialist • 5 Min Read',
-      aeoAnswer: 'Key Takeaway: Licensed walking safaris in Arusha National Park, Tarangire concessions, and Empakaai Crater are escorted by armed TAWA/TANAPA rangers and reveal tracking, medicinal botany, and silent foot encounters.',
-      heroImage: 'img/safari/tour-ranger-patrol.jpg',
-      lead: 'Stepping outside the protective steel frame of a 4x4 Land Cruiser reawakens instincts modern life has put to sleep. Suddenly you feel the crunch of red earth, smell crushed wild sage, and hear every wingbeat across the savanna.',
-      body: [
-        'On a driving safari, you observe wildlife from an elevated window. On a guided walking safari — what we proudly call "No Risk No Reward" — you become a respectful participant inside the ecosystem itself. Every walk is conducted in strict partnership with military-trained, armed TAWA and TANAPA rangers who know these valleys intimately.',
-        'QUOTE::Rangers are the silent guardians of Tanzania’s wilderness, and guides are the living voice of nature. Walking beside them changes how you see the wild forever.',
-        'H3::What You Discover Only on Foot',
-        'From a vehicle, you rarely notice the miniature wonders sustaining the Serengeti: dung beetles navigating by the Milky Way, weaver bird architecture, medicinal acacia resins used by Maasai elders for centuries, or the warm scent of a fresh giraffe trail.',
-        'Before every walk we check wind direction with dry dust, brief our single-file hand signals, and move quietly along game trails. Standing fifty meters downwind of a towering giraffe or watching buffalo graze across an open glade delivers a humbling stillness no vehicle can replicate.',
-        'IMAGES::img/safari/hero-bush-walk.jpg|Guided bush walk across Tanzanian acacia plains::img/safari/gallery-safari-walk.jpg|Tracking wildlife on foot with Chacha and rangers'
-      ]
-    },
-    'maasai-rubega-heritage': {
-      slug: 'maasai-rubega-shuka-heritage',
-      category: 'Living Heritage • Cultural Identity',
-      title: 'The Maasai Rubega: Why I Wear My Traditional Shúkà With Pride',
-      meta: 'By Chacha The Ambassador Guide • Cultural Ambassador • 5 Min Read',
-      aeoAnswer: 'Key Takeaway: The Maasai Rubega shuka symbolizes courage, rain, and stewardship of East Africa’s savannas — grounding our ethical, non-exploitative cultural visits directly in local kinship.',
-      heroImage: 'img/safari/chacha-maasai-adumu.jpg',
-      lead: 'Vibrant crimson woven with ochre and obsidian stripes — the Maasai Rubega shúkà is far more than cloth. It is a living emblem of courage, unity, and ancestral stewardship over East Africa’s great savannas.',
-      body: [
-        'For centuries, the Maasai people have coexisted with lions, elephants, and wildebeest without fences or industrial exploitation. Our pastoral traditions teach that wildlife and humanity share one fragile land. Wearing the shúkà honors the elders who taught me my very first animal tracks as a boy.',
-        'QUOTE::Red stands for bravery and protection; blue reflects the rains that feed the Serengeti grass; ochre remembers the soil that sustains every living creature.',
-        'H3::Ethical Cultural Encounters Without Exploitation',
-        'Too often, mass tourism reduces indigenous communities to hurried ten-minute photo stops. At Chacha The Ambassador Safaris, our visits to Maasai bomas and Lake Eyasi Hadzabe camps are built on kinship, dignity, and fair direct community support. Guests sit by the fire, ask genuine questions, and leave with lasting human friendships.',
-        'IMAGES::img/safari/chacha-maasai-rubega-portrait.jpg|Chacha in traditional Maasai Rubega shuka::img/safari/tour-maasai-culture.jpg|Authentic Maasai cultural heritage in Northern Tanzania'
-      ]
-    },
-    'great-migration-calendar': {
-      slug: 'serengeti-great-migration-calendar',
-      category: 'Seasonal Planning • Serengeti',
-      title: 'The Great Migration Calendar: Timing River Crossings & Calving',
-      meta: 'By Chacha The Ambassador Guide • Migration Specialist • 7 Min Read',
-      aeoAnswer: 'Key Takeaway: Visit Ndutu (Southern Serengeti) Jan–Mar for calving season (8,000 calves/day), Grumeti Jun–Jul for western crossings, and Kogatende (Northern Serengeti) Aug–Oct for iconic Mara River crossings.',
-      heroImage: 'img/safari/chacha-driving-cruiser.jpg',
-      lead: 'Over 1.5 million wildebeest, 400,000 zebras, and 200,000 gazelles move in an eternal clockwise circle across the Serengeti ecosystem. Knowing exactly where to stay each month makes all the difference.',
-      body: [
-        'The Great Migration never actually stops — it responds directly to rainfall and fresh mineral-rich grass. Because the Serengeti spans nearly 15,000 square kilometers, choosing the right camp region for your travel dates is essential.',
-        'H3::January – March: Calving Season in Southern Serengeti & Ndutu',
-        'During February, up to 8,000 wildebeest calves are born every single day on the short-grass southern plains. This abundance triggers intense predator activity — making Ndutu the single best place in Africa to witness cheetahs and lions hunting in open daylight.',
-        'H3::June – July: Western Corridor & Grumeti River',
-        'As southern plains dry out, massive columns push northwest toward the Grumeti River, facing their first crocodile-lined water crossings amid golden dry-season skies.',
-        'H3::August – October: Iconic Mara River Crossings (Northern Serengeti)',
-        'The world-famous Mara River crossings unfold across Kogatende and Lamai. Staying in a mobile tented camp near the riverbanks allows us to reach crossing bends at dawn and wait patiently as thousands gather and plunge across.',
-        'QUOTE::Because exact river crossing dates follow nature’s clock, we recommend booking peak migration camps 6 to 12 months ahead and allowing at least 3 nights in the Northern Serengeti.',
-        'IMAGES::img/safari/tour-serengeti-elephants.jpg|Serengeti wilderness plains::img/safari/hero-safari.jpg|Private 4x4 cruiser on Northern Tanzania savanna'
-      ]
-    },
-    'safari-photography-tips': {
-      slug: 'african-wildlife-photography-tips',
-      category: 'Field Craft • Wildlife Photography',
-      title: 'Patience in the Golden Hour: African Wildlife Photography Tips',
-      meta: 'By Chacha The Ambassador Guide • Photographic Safari Guide • 6 Min Read',
-      aeoAnswer: 'Key Takeaway: Bring a 100–400mm or 200–600mm zoom plus a 24–70mm wide lens; our 4x4 cruisers feature pop-up roofs, beanbag supports, 220V power inverters, and golden-hour positioning ahead of moving wildlife.',
-      heroImage: 'img/safari/hero-safari.jpg',
-      lead: 'Great wildlife photography is 20% camera equipment and 80% anticipation, light angle, and vehicle positioning. Here is how we help photographers capture museum-grade images in Tanzania.',
-      body: [
-        'Nothing separates an average snapshot from a breathtaking wildlife portrait like golden-hour light and clean eye-level angles. That is why every Chacha The Ambassador Land Cruiser features wide pop-up roofs, padded lens beanbags, and 220V onboard power inverters.',
-        'H3::Positioning for Light & Anticipated Movement',
-        'Instead of parking directly behind a moving pride of lions, a master guide reads their trajectory and loops smoothly ahead — cutting the engine so the lions walk naturally toward your lens with warm sunrise illumination in their eyes.',
-        'QUOTE::Wait ten more minutes after every other vehicle drives away. Nature rewards patience with the quiet moments no one else sees.',
-        'H3::Essential Gear Checklist for Tanzania',
-        'Bring a 100–400mm or 200–600mm telephoto zoom for portraits, a 24–70mm wide lens for dramatic Serengeti landscapes and Maasai storytelling, dust-seal covers, extra memory cards, and neutral khaki clothing that blends calmly into the bush.',
-        'IMAGES::img/safari/chacha-driving-cruiser.jpg|Custom 4x4 safari cruiser built for photographers::img/safari/clients-crater-selfie.jpg|Memorable moments in Ngorongoro Crater'
-      ]
-    },
-    'makuyuni-guide-academy': {
-      slug: 'makuyuni-practical-guide-academy',
-      category: 'Conservation & Community • Makuyuni',
-      title: 'Mentoring the Next Generation at Makuyuni Practical Guide Academy',
-      meta: 'By Chacha The Ambassador Guide • Academy Founder • 5 Min Read',
-      aeoAnswer: 'Key Takeaway: Direct bookings with Chacha The Ambassador Safaris help fund hands-on field mentorship, wildlife ethics, and anti-poaching discipline for aspiring local guides at Makuyuni Practical Guide Academy.',
-      heroImage: 'img/safari/clients-safari-briefing.jpg',
-      lead: 'True conservation begins with local ownership. Through Makuyuni Practical Guide Academy, we mentor young Tanzanian men and women in ethical wildlife guiding, bushcraft, and environmental stewardship.',
-      body: [
-        'After more than twenty years guiding international travelers through Tanzania’s national parks, I realized that the future of the Serengeti depends on the integrity and skill of the next generation of local guides.',
-        'Textbooks alone cannot teach a young guide how to read a nervous elephant matriarch, maintain respectful wildlife distance, or keep guests calm during an unexpected flat tire in remote bush country. Practical field mentorship is irreplaceable.',
-        'QUOTE::When you book directly with a Tanzanian-owned operator, your safari directly funds local training, wildlife protection, and proud community livelihoods.',
-        'H3::Direct Local Impact With Every Safari',
-        'Every private expedition booked through Chacha The Ambassador Safaris contributes directly to practical training gear, field excursions, and conservation scholarships for aspiring guides in Northern Tanzania — ensuring our wilderness thrives for generations to come.',
-        'IMAGES::img/safari/clients-safari-briefing.jpg|Field training and guest briefing with Master Guide Chacha::img/safari/chacha-radio-conservation.jpg|Field coordination and conservation leadership'
-      ]
-    }
-  };
-
   var PKG_ALIASES = {
     '7-day-northern-circuit-big-5': '7day-northern-circuit',
     '5-day-bush-walking-safari': '5day-bush-walking',
@@ -567,15 +454,6 @@
     '4-day-maasai-hadzabe-culture': '4day-cultural-safari',
     '6-day-ngorongoro-tarangire': '6day-crater-giants',
     '10-day-serengeti-zanzibar': '10day-bush-to-beach'
-  };
-
-  var ARTICLE_ALIASES = {
-    'reading-the-dust-maasai-lion-tracking': 'reading-the-dust',
-    'armed-ranger-bush-walks': 'armed-ranger-bush-walks',
-    'maasai-rubega-shuka-heritage': 'maasai-rubega-heritage',
-    'serengeti-great-migration-calendar': 'great-migration-calendar',
-    'african-wildlife-photography-tips': 'safari-photography-tips',
-    'makuyuni-practical-guide-academy': 'makuyuni-guide-academy'
   };
 
   function resolveSlug(raw, aliases) {
@@ -668,16 +546,6 @@
         meta: p.duration + ' · From ' + p.price + ' USD',
         href: ASSET_BASE + 'safari/' + p.slug + '/',
         keywords: (p.title + ' ' + p.parks + ' ' + p.subtitle).toLowerCase()
-      });
-    });
-    Object.keys(BLOG_ARTICLES).forEach(function (k) {
-      var a = BLOG_ARTICLES[k];
-      index.push({
-        type: 'Guide',
-        label: a.title,
-        meta: a.category,
-        href: ASSET_BASE + 'stories/' + a.slug + '/',
-        keywords: (a.title + ' ' + a.category + ' ' + a.lead).toLowerCase()
       });
     });
     [
@@ -883,96 +751,115 @@
   }
 
   /* --------------------------------------------------------------------------
-     5. DYNAMIC BLOG ARTICLE RENDERER (/stories/<slug>/)
-     -------------------------------------------------------------------------- */
-  function initBlogDetailPage() {
-    var root = document.getElementById('blog-dynamic-root');
-    if (!root) return;
-
-    var params = new URLSearchParams(window.location.search);
-    var rawArticle = params.get('article') || getPathSlug('stories') || 'reading-the-dust-maasai-lion-tracking';
-    var slug = resolveSlug(rawArticle, ARTICLE_ALIASES);
-    var article = BLOG_ARTICLES[slug] || BLOG_ARTICLES['reading-the-dust'];
-
-    document.title = article.title + ' | Chacha The Ambassador Safaris';
-    var metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) metaDesc.setAttribute('content', article.lead);
-
-    var hero = document.getElementById('article-hero-banner');
-    if (hero) hero.style.backgroundImage = "url('" + ASSET_BASE + article.heroImage + "')";
-
-    var setText = function (id, val) {
-      var el = document.getElementById(id);
-      if (el) el.textContent = val;
-    };
-
-    setText('article-breadcrumb', article.title);
-    setText('article-category', article.category);
-    setText('article-title', article.title);
-    setText('article-meta', article.meta);
-    setText('article-aeo-answer', article.aeoAnswer);
-    setText('article-lead', article.lead);
-
-    var leadImg = document.getElementById('article-lead-img');
-    if (leadImg) {
-      leadImg.src = ASSET_BASE + article.heroImage;
-      leadImg.alt = article.title;
-    }
-
-    var bodyEl = document.getElementById('article-body-content');
-    if (bodyEl) {
-      bodyEl.innerHTML = article.body.map(function (block) {
-        if (block.indexOf('QUOTE::') === 0) {
-          return '<blockquote class="blog-quote-box">"' + block.replace('QUOTE::', '') + '"</blockquote>';
-        }
-        if (block.indexOf('H3::') === 0) {
-          return '<h2 class="font-serif font-weight-bold" style="color: var(--c-obsidian); font-size: 1.5rem; margin-top: 26px; margin-bottom: 10px;">' + block.replace('H3::', '') + '</h2>';
-        }
-        if (block.indexOf('IMAGES::') === 0) {
-          var parts = block.replace('IMAGES::', '').split('::');
-          var cols = parts.map(function (p) {
-            var seg = p.split('|');
-            return '<div class="col-md-6 mb-3"><img src="' + ASSET_BASE + seg[0] + '" alt="' + (seg[1] || 'Tanzania Safari') + '" loading="lazy" style="width:100%;height:240px;object-fit:cover;border-radius:4px;"></div>';
-          }).join('');
-          return '<div class="row my-4">' + cols + '</div>';
-        }
-        return '<p>' + block + '</p>';
-      }).join('');
-    }
-  }
-
-  /* --------------------------------------------------------------------------
-     6. SAFARI PACKAGE CATEGORY FILTER (/ & /safaris/)
+     5. STATIC SAFARI CATALOGUE FILTERING (/safaris.html & /safaris/)
      -------------------------------------------------------------------------- */
   function initPackageFilters() {
-    var filterBar = document.querySelector('.safari-filter-bar');
-    if (!filterBar) return;
+    var filterBar = document.querySelector('[data-static-filter-bar]');
+    var cards = Array.prototype.slice.call(document.querySelectorAll('.safari-package-col'));
+    if (!filterBar || !cards.length) return;
 
-    var buttons = filterBar.querySelectorAll('.safari-filter-btn');
-    var cards = document.querySelectorAll('.safari-package-col');
+    var buttons = Array.prototype.slice.call(filterBar.querySelectorAll('[data-filter]'));
+    var searchForm = document.querySelector('[data-static-search-form]');
+    var searchInput = searchForm ? searchForm.querySelector('input[name="q"]') : null;
+    var clearBtn = searchForm ? searchForm.querySelector('[data-static-search-clear]') : null;
+    var emptyBanner = document.querySelector('[data-static-empty]');
+    var countBadge = document.querySelector('[data-static-count-pill]');
+    var h1El = document.querySelector('[data-static-cat-h1]');
+    var descEl = document.querySelector('[data-static-cat-desc]');
+    var crumbEl = document.querySelector('[data-static-cat-crumb]');
 
-    function applyFilter(category) {
+    var catMeta = {
+      '': { h1: 'Explore All Zanzibar Tours, Treks & Safaris', desc: 'Browse 60 private trips across Zanzibar Day Tours, Island Villas, Kilimanjaro Hiking, Zanzibar Culture, and Northern Circuit Safaris.', crumb: 'All Tour Packages' },
+      'day-tours': { h1: 'Zanzibar Day Tours & Marine Excursions', desc: 'Book private Zanzibar day excursions including Stone Town, Prison Island giant tortoises, Safari Blue, Mnemba snorkeling, Nakupenda & Jozani Forest.', crumb: 'Zanzibar Day Tours' },
+      'luxury-experiences': { h1: 'Luxury Island Villas & Fly-In Safari Retreats', desc: 'Private Mnemba villas, Nungwi yacht charters, Pemba & Mafia island resorts, and light-aircraft Serengeti-to-Zanzibar itineraries.', crumb: 'Luxury Experiences' },
+      'hiking-trekking': { h1: 'Kilimanjaro Climbs, Highland Hikes & Armed Walking Safaris', desc: 'Guided trekking: Machame, Lemosho, Marangu huts, Rongai, Mount Meru, Usambara, Udzungwa & armed TAWA walking safaris.', crumb: 'Hiking & Trekking' },
+      'zanzibar-culture': { h1: 'Zanzibar Heritage, Spice Farms & Cultural Trails', desc: 'Explore Kizimbani spice cooking classes, Stone Town doors, Nungwi dhow shipyards, Forodhani food tours, Jambiani seaweed & Chumbe eco island.', crumb: 'Zanzibar Culture' },
+      'northern-circuit': { h1: 'Northern Circuit Big 5 & Great Migration Safaris', desc: 'Private 4x4 safaris across Serengeti Migration routes, Ngorongoro Crater, Tarangire elephants, Lake Eyasi & bush-to-beach combinations.', crumb: 'Northern Circuit' }
+    };
+
+    var activeCat = '';
+    var activeQ = '';
+
+    function syncUrl() {
+      if (!window.history || !window.history.replaceState) return;
+      var p = new URLSearchParams();
+      if (activeCat) p.set('category', activeCat);
+      if (activeQ) p.set('q', activeQ);
+      var base = window.location.pathname;
+      var qs = p.toString();
+      window.history.replaceState(null, '', qs ? (base + '?' + qs) : base);
+    }
+
+    function applyFilter() {
+      var qLower = activeQ.trim().toLowerCase();
+      var visible = 0;
+
       buttons.forEach(function (btn) {
-        btn.classList.toggle('active', btn.getAttribute('data-filter') === category);
+        var f = btn.getAttribute('data-filter') || '';
+        btn.classList.toggle('active', f === activeCat);
       });
+
       cards.forEach(function (card) {
-        var cats = (card.getAttribute('data-category') || '').split(' ');
-        card.style.display = (category === 'all' || cats.indexOf(category) !== -1) ? '' : 'none';
+        var cat = card.getAttribute('data-category') || '';
+        var hay = (card.getAttribute('data-search') || card.textContent || '').toLowerCase();
+        var okCat = (!activeCat || cat === activeCat);
+        var okQ = (!qLower || qLower.split(/\s+/).every(function (t) { return hay.indexOf(t) !== -1; }));
+        var show = okCat && okQ;
+        card.style.display = show ? '' : 'none';
+        if (show) visible++;
       });
+
+      if (emptyBanner) emptyBanner.style.display = visible === 0 ? 'block' : 'none';
+      if (countBadge) countBadge.textContent = visible + ' PRIVATE TOURS · ZANZIBAR & MAINLAND TANZANIA';
+      if (clearBtn) clearBtn.style.display = activeQ ? '' : 'none';
+
+      var info = catMeta[activeCat] || catMeta[''];
+      if (h1El) h1El.textContent = info.h1;
+      if (descEl) descEl.textContent = info.desc;
+      if (crumbEl) crumbEl.textContent = info.crumb;
     }
 
     buttons.forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        applyFilter(btn.getAttribute('data-filter'));
+      btn.addEventListener('click', function (e) {
+        e.preventDefault();
+        activeCat = btn.getAttribute('data-filter') || '';
+        applyFilter();
+        syncUrl();
       });
     });
 
-    var params = new URLSearchParams(window.location.search);
-    var initialCat = params.get('category') || params.get('style');
-    if (initialCat) {
-      var matchingBtn = filterBar.querySelector('[data-filter="' + initialCat + '"]');
-      if (matchingBtn) applyFilter(initialCat);
+    if (searchForm && searchInput) {
+      searchForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        activeQ = searchInput.value || '';
+        applyFilter();
+        syncUrl();
+      });
+      searchInput.addEventListener('input', function () {
+        activeQ = searchInput.value || '';
+        applyFilter();
+      });
     }
+
+    if (clearBtn && searchInput) {
+      clearBtn.addEventListener('click', function (e) {
+        e.preventDefault();
+        searchInput.value = '';
+        activeQ = '';
+        applyFilter();
+        syncUrl();
+      });
+    }
+
+    var params = new URLSearchParams(window.location.search);
+    var initCat = params.get('category') || params.get('style') || '';
+    if (catMeta[initCat]) activeCat = initCat;
+    var initQ = params.get('q') || '';
+    if (initQ && searchInput) {
+      searchInput.value = initQ;
+      activeQ = initQ;
+    }
+    applyFilter();
   }
 
   /* --------------------------------------------------------------------------
@@ -1189,7 +1076,6 @@
     initSiteSearch();
     initWhySlideshow();
     initItineraryDetailPage();
-    initBlogDetailPage();
     initPackageFilters();
     initFaqAccordion();
     initContactForm();

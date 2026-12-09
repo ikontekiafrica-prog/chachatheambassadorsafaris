@@ -4,6 +4,10 @@ declare(strict_types=1);
 require_once __DIR__ . '/app/bootstrap.php';
 
 $stories = StoriesRepo::all(true);
+$dbDown  = StoriesRepo::lastDbFailed();
+if ($dbDown) {
+    http_response_code(503);
+}
 $e = [Security::class, 'e'];
 
 View::renderHead([
@@ -36,8 +40,10 @@ View::renderHeader('stories');
 
     <section class="guides-grid-section">
         <div class="container">
-            <?php if (!$stories): ?>
-                <div class="alert alert-info">New bush stories are coming soon. <a href="<?= $e(app_url('safaris/')) ?>">Browse all 60 packages &rarr;</a></div>
+            <?php if ($dbDown): ?>
+                <div class="alert alert-warning">Articles could not be loaded because the database connection is currently unavailable. Please verify your MySQL settings in <code>.env</code>.</div>
+            <?php elseif (!$stories): ?>
+                <div class="alert alert-info">No articles have been published yet. <a href="<?= $e(app_url('safaris/')) ?>">Browse our 60 static tours &rarr;</a></div>
             <?php else: ?>
                 <div class="row">
                     <?php foreach ($stories as $st): ?>

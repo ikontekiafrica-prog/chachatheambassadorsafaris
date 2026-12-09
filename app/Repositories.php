@@ -159,9 +159,17 @@ final class PackagesRepo
 
 final class StoriesRepo
 {
+    private static bool $dbFailed = false;
+
+    public static function lastDbFailed(): bool
+    {
+        return self::$dbFailed;
+    }
+
     /** @return array<int, array<string, mixed>> */
     public static function all(bool $onlyPublished = true, ?int $limit = null): array
     {
+        self::$dbFailed = false;
         try {
             $sql = 'SELECT * FROM stories';
             if ($onlyPublished) {
@@ -173,14 +181,15 @@ final class StoriesRepo
             }
             return array_map([self::class, 'hydrate'], Database::connection()->query($sql)->fetchAll());
         } catch (Throwable $ex) {
-            error_log('StoriesRepo::all DB fallback: ' . $ex->getMessage());
-            $items = require dirname(__DIR__) . '/database/stories_catalog.php';
-            return $limit !== null ? array_slice($items, 0, max(1, $limit)) : $items;
+            self::$dbFailed = true;
+            error_log('StoriesRepo::all DB error: ' . $ex->getMessage());
+            return [];
         }
     }
 
     public static function findBySlug(string $slug, bool $onlyPublished = true): ?array
     {
+        self::$dbFailed = false;
         try {
             $sql = 'SELECT * FROM stories WHERE slug = :slug';
             if ($onlyPublished) {
@@ -191,13 +200,8 @@ final class StoriesRepo
             $row = $stmt->fetch();
             return $row ? self::hydrate($row) : null;
         } catch (Throwable $ex) {
-            error_log('StoriesRepo::findBySlug DB fallback: ' . $ex->getMessage());
-            $items = require dirname(__DIR__) . '/database/stories_catalog.php';
-            foreach ($items as $s) {
-                if ($s['slug'] === $slug) {
-                    return $s;
-                }
-            }
+            self::$dbFailed = true;
+            error_log('StoriesRepo::findBySlug DB error: ' . $ex->getMessage());
             return null;
         }
     }

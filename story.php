@@ -6,9 +6,22 @@ require_once __DIR__ . '/app/bootstrap.php';
 $slug  = Security::slugify((string)($_GET['slug'] ?? ''));
 $story = $slug !== '' ? StoriesRepo::findBySlug($slug, true) : null;
 
+if (StoriesRepo::lastDbFailed()) {
+    http_response_code(503);
+    View::renderHead([
+        'title'       => 'Articles Unavailable | Chacha Safaris',
+        'description' => 'Database connection required to load articles.',
+        'canonical'   => app_canonical('stories/'),
+    ]);
+    View::renderHeader('stories');
+    echo '<section class="py-5"><div class="container"><div class="alert alert-warning mb-0">This article cannot be loaded right now because the database connection is unavailable.</div></div></section>';
+    View::renderFooter();
+    exit;
+}
+
 if (!$story) {
     http_response_code(404);
-    require __DIR__ . '/404.php';
+    readfile(__DIR__ . '/404.html');
     exit;
 }
 

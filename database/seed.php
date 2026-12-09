@@ -32,9 +32,8 @@ require_once dirname(__DIR__) . '/app/Database.php';
 
 $pdo = Database::connection();
 
-// 2. Load & Audit 60 Packages (strict non-cannibalisation check)
+// 2. Load & Audit 60 Static Packages (strict non-cannibalisation check)
 $packages = require __DIR__ . '/packages_catalog.php';
-$stories  = require __DIR__ . '/stories_catalog.php';
 
 $seenSlugs = [];
 $seenKeywords = [];
@@ -144,74 +143,18 @@ foreach (SiteSettingsRepo::DEFAULTS as $k => $v) {
     $stmt->execute([':k' => $k, ':v' => $v]);
 }
 
-// 6. Ensure stories.primary_keyword column exists & seed Stories idempotently (packages remain purely static)
+// 6. Ensure stories.primary_keyword column exists (never auto-seed/overwrite articles managed in /admin)
 $colExists = $pdo->query("SELECT COUNT(*) FROM information_schema.COLUMNS WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = 'stories' AND COLUMN_NAME = 'primary_keyword'")->fetchColumn();
 if ((int)$colExists === 0) {
     $pdo->exec("ALTER TABLE `stories` ADD COLUMN `primary_keyword` VARCHAR(160) NOT NULL DEFAULT '' AFTER `slug`");
 }
+echo "Stories table ready (100% admin-managed; zero starter stories auto-seeded).\n";
 
-$storyStmt = $pdo->prepare(
-    'INSERT INTO stories (
-        slug, primary_keyword, category, title, h1, meta_title, meta_description, aeo_answer,
-        author_name, author_role, read_time, excerpt, body_blocks_json,
-        image_path, image_alt, is_published
-    ) VALUES (
-        :slug, :primary_keyword, :category, :title, :h1, :meta_title, :meta_description, :aeo_answer,
-        :author_name, :author_role, :read_time, :excerpt, :body_blocks_json,
-        :image_path, :image_alt, 1
-    ) ON DUPLICATE KEY UPDATE
-        primary_keyword = VALUES(primary_keyword),
-        category = VALUES(category),
-        title = VALUES(title),
-        h1 = VALUES(h1),
-        meta_title = VALUES(meta_title),
-        meta_description = VALUES(meta_description),
-        aeo_answer = VALUES(aeo_answer),
-        author_name = VALUES(author_name),
-        author_role = VALUES(author_role),
-        read_time = VALUES(read_time),
-        excerpt = VALUES(excerpt),
-        body_blocks_json = VALUES(body_blocks_json),
-        image_path = VALUES(image_path),
-        image_alt = VALUES(image_alt)'
-);
-
-foreach ($stories as $s) {
-    $storyStmt->execute([
-        ':slug'             => $s['slug'],
-        ':primary_keyword'  => $s['primary_keyword'] ?? '',
-        ':category'         => $s['category'],
-        ':title'            => $s['title'],
-        ':h1'               => $s['h1'],
-        ':meta_title'       => $s['meta_title'],
-        ':meta_description' => $s['meta_description'],
-        ':aeo_answer'       => $s['aeo_answer'],
-        ':author_name'      => $s['author_name'],
-        ':author_role'      => $s['author_role'],
-        ':read_time'        => $s['read_time'],
-        ':excerpt'          => $s['excerpt'],
-        ':body_blocks_json' => json_encode($s['body_blocks'], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES),
-        ':image_path'       => $s['image_path'],
-        ':image_alt'        => $s['image_alt'],
-    ]);
-}
-echo "Seeded " . count($stories) . " travel stories into MySQL.\n";
-
-// 7. Export standalone SQL seed file for dynamic tables (site_settings & stories; packages remain static in PHP)
+// 7. Export standalone SQL seed file (admins/site_settings ONLY; packages static PHP, stories managed in admin)
 $q = static fn(string $v): string => $pdo->quote($v);
-$sqlDump = "-- Generated Dynamic Seed Data (Site Settings & Stories; Tour Packages are static PHP in database/data/)\nUSE `{$dbName}`;\n\n";
+$sqlDump = "-- Generated Settings SQL (Packages are static PHP; Articles are managed dynamically in /admin)\nUSE `{$dbName}`;\n\n";
 foreach (SiteSettingsRepo::DEFAULTS as $k => $v) {
     $sqlDump .= "INSERT IGNORE INTO `site_settings` (`setting_key`, `setting_value`) VALUES ({$q($k)}, {$q($v)});\n";
-}
-$sqlDump .= "\n";
-foreach ($stories as $s) {
-    $vals = [
-        $q($s['slug']), $q($s['primary_keyword'] ?? ''), $q($s['category']), $q($s['title']), $q($s['h1']), $q($s['meta_title']), $q($s['meta_description']), $q($s['aeo_answer']),
-        $q($s['author_name']), $q($s['author_role']), $q($s['read_time']), $q($s['excerpt']),
-        $q(json_encode($s['body_blocks'], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES)),
-        $q($s['image_path']), $q($s['image_alt']), '1'
-    ];
-    $sqlDump .= "INSERT IGNORE INTO `stories` (`slug`,`primary_keyword`,`category`,`title`,`h1`,`meta_title`,`meta_description`,`aeo_answer`,`author_name`,`author_role`,`read_time`,`excerpt`,`body_blocks_json`,`image_path`,`image_alt`,`is_published`) VALUES (" . implode(',', $vals) . ");\n";
 }
 file_put_contents(__DIR__ . '/seed.sql', $sqlDump);
 echo "Exported database/seed.sql (" . round(filesize(__DIR__ . '/seed.sql') / 1024, 1) . " KB)\n";

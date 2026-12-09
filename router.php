@@ -23,12 +23,20 @@ if ($path === '/') {
 } elseif ($path === '/admin') {
     require __DIR__ . '/admin/index.php';
 } elseif ($path === '/about') {
-    require __DIR__ . '/about.php';
+    readfile(__DIR__ . '/about.html');
 } elseif ($path === '/safaris') {
-    require __DIR__ . '/safaris.php';
+    readfile(__DIR__ . '/safaris.html');
+} elseif ($path === '/safari') {
+    header('Location: /safaris/', true, 301);
+    exit;
 } elseif (preg_match('#^/safari/([a-z0-9\-]+)$#', $path, $m)) {
-    $_GET['slug'] = $m[1];
-    require __DIR__ . '/safari.php';
+    $pkgHtml = __DIR__ . '/safari/' . $m[1] . '/index.html';
+    if (is_file($pkgHtml)) {
+        readfile($pkgHtml);
+    } else {
+        http_response_code(404);
+        readfile(__DIR__ . '/404.html');
+    }
 } elseif ($path === '/stories') {
     require __DIR__ . '/stories.php';
 } elseif (preg_match('#^/stories/([a-z0-9\-]+)$#', $path, $m)) {
@@ -37,9 +45,9 @@ if ($path === '/') {
 } elseif ($path === '/contact') {
     require __DIR__ . '/contact.php';
 } elseif ($path === '/privacy-policy') {
-    require __DIR__ . '/privacy-policy.php';
+    readfile(__DIR__ . '/privacy-policy.html');
 } elseif ($path === '/terms-and-conditions') {
-    require __DIR__ . '/terms-and-conditions.php';
+    readfile(__DIR__ . '/terms-and-conditions.html');
 } elseif ($path === '/sitemap.xml') {
     require __DIR__ . '/sitemap.php';
 } elseif (preg_match('#^/admin/([a-z0-9_\-]+\.php)$#', $path, $m) && is_file(__DIR__ . '/admin/' . $m[1])) {
@@ -47,5 +55,6 @@ if ($path === '/') {
 } elseif (preg_match('#^/api/([a-z0-9_\-]+\.php)$#', $path, $m) && is_file(__DIR__ . '/api/' . $m[1])) {
     require __DIR__ . '/api/' . $m[1];
 } else {
-    require __DIR__ . '/404.php';
+    http_response_code(404);
+    readfile(__DIR__ . '/404.html');
 }

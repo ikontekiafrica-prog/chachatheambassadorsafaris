@@ -342,25 +342,31 @@ View::renderHeader('home');
                 </div>
             </div>
 
-            <div class="row">
-                <?php foreach ($latestStories as $st): ?>
-                <div class="col-lg-4 col-md-6">
-                    <article class="safari-package-card">
-                        <a href="<?= $e(app_url('stories/' . $st['slug'] . '/')) ?>" class="safari-card-thumb">
-                            <img src="<?= $e(app_asset($st['image_path'])) ?>" alt="<?= $e($st['image_alt']) ?>" loading="lazy" decoding="async">
-                            <span class="safari-thumb-bar">
-                                <span><?= $e($st['category']) ?></span>
-                                <span class="price"><?= $e($st['read_time']) ?></span>
-                            </span>
-                        </a>
-                        <div class="safari-card-body">
-                            <h3><a href="<?= $e(app_url('stories/' . $st['slug'] . '/')) ?>"><?= $e($st['title']) ?></a></h3>
-                            <a href="<?= $e(app_url('stories/' . $st['slug'] . '/')) ?>" class="safari-card-link"><span>Read article</span> <i class="fa fa-arrow-right"></i></a>
-                        </div>
-                    </article>
+            <?php if (StoriesRepo::lastDbFailed()): ?>
+                <div class="alert alert-warning">Field stories require an active MySQL database connection.</div>
+            <?php elseif (!$latestStories): ?>
+                <div class="alert alert-light border">No articles have been published yet. Visit <a href="<?= $e(app_url('safaris/')) ?>">All 60 Tour Packages</a> or check back soon.</div>
+            <?php else: ?>
+                <div class="row">
+                    <?php foreach ($latestStories as $st): ?>
+                    <div class="col-lg-4 col-md-6">
+                        <article class="safari-package-card">
+                            <a href="<?= $e(app_url('stories/' . $st['slug'] . '/')) ?>" class="safari-card-thumb">
+                                <img src="<?= $e(app_asset($st['image_path'])) ?>" alt="<?= $e($st['image_alt']) ?>" loading="lazy" decoding="async">
+                                <span class="safari-thumb-bar">
+                                    <span><?= $e($st['category']) ?></span>
+                                    <span class="price"><?= $e($st['read_time']) ?></span>
+                                </span>
+                            </a>
+                            <div class="safari-card-body">
+                                <h3><a href="<?= $e(app_url('stories/' . $st['slug'] . '/')) ?>"><?= $e($st['title']) ?></a></h3>
+                                <a href="<?= $e(app_url('stories/' . $st['slug'] . '/')) ?>" class="safari-card-link"><span>Read article</span> <i class="fa fa-arrow-right"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                    <?php endforeach; ?>
                 </div>
-                <?php endforeach; ?>
-            </div>
+            <?php endif; ?>
         </div>
     </section>
 

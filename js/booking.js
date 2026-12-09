@@ -136,6 +136,35 @@
     var forms = document.querySelectorAll('.js-booking-form');
     if (!forms.length) return;
 
+    var ctxPromise = null;
+    function ensureBookingContext() {
+      var needsToken = Array.prototype.some.call(forms, function (f) {
+        var tok = f.querySelector('[name="csrf_token"]');
+        return tok && !tok.value;
+      });
+      if (!needsToken) return Promise.resolve();
+      if (!ctxPromise) {
+        var apiBase = (window.SAFARI_API_BASE || '/api').replace(/\/+$/, '');
+        ctxPromise = fetch(apiBase + '/booking-context.php', {
+          headers: { 'Accept': 'application/json' },
+          credentials: 'same-origin'
+        })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (ctx) {
+            if (ctx && ctx.csrf_token) {
+              Array.prototype.forEach.call(forms, function (f) {
+                var tok = f.querySelector('[name="csrf_token"]');
+                if (tok) tok.value = ctx.csrf_token;
+              });
+            }
+          })
+          .catch(function () {});
+      }
+      return ctxPromise;
+    }
+
+    ensureBookingContext();
+
     Array.prototype.forEach.call(forms, function (form) {
       var dateInput = form.querySelector('input[name="travel_date"]');
       if (dateInput && !dateInput.getAttribute('min')) {
@@ -168,13 +197,16 @@
           btn.innerHTML = '<span>Sending Booking Request...</span>';
         }
 
-        var formData = new FormData(form);
-        fetch(form.getAttribute('action'), {
-          method: 'POST',
-          body: formData,
-          headers: { 'Accept': 'application/json' },
-          credentials: 'same-origin'
-        })
+        ensureBookingContext()
+          .then(function () {
+            var formData = new FormData(form);
+            return fetch(form.getAttribute('action'), {
+              method: 'POST',
+              body: formData,
+              headers: { 'Accept': 'application/json' },
+              credentials: 'same-origin'
+            });
+          })
           .then(function (res) {
             return res.json().then(function (data) {
               return { status: res.status, data: data };
